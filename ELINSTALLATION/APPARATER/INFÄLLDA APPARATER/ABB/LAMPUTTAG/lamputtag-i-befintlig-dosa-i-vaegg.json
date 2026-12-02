@@ -2,7 +2,11 @@
   "itm_name": "LAMPUTTAG I BEFINTLIG DOSA I VÄGG",
   "itm_description": "INFÄLLT LAMPUTTAG TYP DCL 230 V MED JORD INSTALLERAD I BEFINTLIG DOSA.",
   "itm_image": "",
-  "itm_keywords": [],
+  "itm_keywords": [
+    "ABB",
+    "DCL",
+    "JUSSI"
+  ],
   "itm_quantity": 1,
   "itm_comments": [],
   "itm_tasks": [

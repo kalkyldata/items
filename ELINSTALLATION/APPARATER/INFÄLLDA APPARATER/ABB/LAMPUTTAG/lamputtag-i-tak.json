@@ -2,7 +2,11 @@
   "itm_name": "LAMPUTTAG I TAK",
   "itm_description": "INFÄLLT LAMPUTTAG TYP DCL 230 V MED JORD OCH TAKKROK I TAKDOSA. MONTERAD PÅ REGEL I REGELVERK. INKLUSIVE TAKDOSA.",
   "itm_image": "",
-  "itm_keywords": [],
+  "itm_keywords": [
+    "ABB",
+    "DCL",
+    "TAKKROK"
+  ],
   "itm_quantity": 1,
   "itm_comments": [],
   "itm_tasks": [

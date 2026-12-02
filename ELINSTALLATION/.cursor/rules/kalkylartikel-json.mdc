@@ -10,7 +10,7 @@ Roten är ett objekt. `itm_name` krävs. Arbetet ligger i `itm_tasks`. Utelämna
 
 Filnamn: små bokstäver, bindestreck, `å/ä` som `a`, `ö` som `o`, inga mellanslag. En fil per artikel. Lägg filen i mappen för arbetet, i samma gren som liknande artiklar.
 
-Vid `SV-ATL`: fyll `tsk_work_code` när en kod finns, och sätt `tsk_work_task_duration` som reserv. Saknas kod och raden ska ha tid, använd `Övrig tid` och skriv tiden själv. En rad utan tid har tom kod och duration `0`.
+Vid `SV-ATL`: fyll `tsk_work_code` när en kod finns, och sätt `tsk_work_task_duration` som reserv. Saknas kod och raden ska ha tid, använd `Övrig tid` och skriv tiden själv. En rad utan tid har tom kod och duration `0`. En arbetskod får innehålla annat än siffror, till exempel `2020759-UTP`. Kontrollen varnar inte för det.
 
 Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_amount` är åtgång per utförd uppgift, i samma enhet som priset. Ett styck ur ett 100-pack är `0.01`. Saknas nummer, använd `Övrigt material` och ange namn och pris.
 

@@ -224,8 +224,9 @@ uppgift ("task") i den listan:
     - "tsk_work_code" innehåller något (är inte tomt).
     Normaliseras innan jämförelse: whitespace trimmas bort. Ingen
     nollutfyllnad görs här eftersom arbetskoder har varierande längd
-    (9-10 siffror har setts i exempeldata) utan något etablerat
-    fast format.
+    utan något etablerat fast format. En kod får innehålla annat än
+    siffror, till exempel ett suffix som 2020759-UTP. Det är en egen
+    kod och ger ingen strukturvarning.
 
 
 -----------------------------------------------------------------------
@@ -798,11 +799,9 @@ def check_task(task, i, rep):
         rep.warn(f"{where}: ovanligt tecken i artikelnummer {mat_no!r}.")
     if work_code and not work_type:
         rep.err(f"{where}: har arbetskod {work_code} men tom tsk_work_type.")
-    if work_code and not re.fullmatch(r"\d+", work_code):
-        rep.warn(f"{where}: arbetskod {work_code!r} är inte enbart siffror.")
     if work_code and is_type(dur, NUM) and dur == 0:
         rep.warn(f"{where}: arbetskod {work_code} men tsk_work_task_duration = 0.")
-    if not work_code and is_type(dur, NUM) and dur > 0:
+    if not work_code and is_type(dur, NUM) and dur > 0 and work_type != "Övrig tid":
         rep.warn(f"{where}: tid {dur} h angiven men arbetskod saknas.")
     if not mat_no and is_type(g("tsk_material_user_price"), NUM) and g("tsk_material_user_price") > 0:
         rep.warn(f"{where}: pris angivet men artikelnummer saknas.")
@@ -1238,7 +1237,9 @@ def write_report(
             )
 
             found_codes = used_work_codes & set(work_records.keys())
-            missing_codes = sorted(used_work_codes - set(work_records.keys()))
+            not_in_list = sorted(used_work_codes - set(work_records.keys()))
+            missing_codes = [c for c in not_in_list if re.fullmatch(r"\d+", c)]
+            derived_codes = [c for c in not_in_list if c not in set(missing_codes)]
 
             buckets = defaultdict(list)
             for c in found_codes:
@@ -1259,7 +1260,10 @@ def write_report(
             out.write(f"  - Utgångna (N):                          {len(expired_codes)}\n")
             out.write(f"  - Egna/lokala rader (E):                 {len(own_codes)}\n")
             out.write(f"  - Okänt värde i giltighetsfältet:        {len(unknown_codes)}\n")
-            out.write(f"  - EJ REGISTRERADE (finns ej i listan):   {len(missing_codes)}\n\n")
+            out.write(f"  - EJ REGISTRERADE (finns ej i listan):   {len(missing_codes)}\n")
+            out.write(
+                f"  - Egna koder (annat än siffror, inte i listan): {len(derived_codes)}\n\n"
+            )
 
             out.write("EJ REGISTRERADE ARBETSKODER - DETALJER\n")
             out.write("-" * 60 + "\n")
@@ -1267,6 +1271,26 @@ def write_report(
                 out.write("Inga oregistrerade arbetskoder. Allt finns i arbetskodslistan.\n\n")
             else:
                 for code in missing_codes:
+                    out.write(f"\nArbetskod: {code}\n")
+                    for path, desc, tsk_name in work_usage_map[code]:
+                        out.write(
+                            f"  - Fil: {path}\n"
+                            f"    Arbetsbeskrivning i item-fil: {desc or '(saknas)'}\n"
+                            f"    Task: {tsk_name or '(saknas)'}\n"
+                        )
+                out.write("\n")
+
+            out.write("EGNA ARBETSKODER (ANNAT ÄN SIFFROR) - DETALJER\n")
+            out.write("-" * 60 + "\n")
+            out.write(
+                "Dessa koder är egna varianter, till exempel en omräkning per meter\n"
+                "eller en summerad kod. De ska inte finnas i ackordstidslistan och\n"
+                "räknas inte som saknade.\n"
+            )
+            if not derived_codes:
+                out.write("Inga egna koder.\n\n")
+            else:
+                for code in derived_codes:
                     out.write(f"\nArbetskod: {code}\n")
                     for path, desc, tsk_name in work_usage_map[code]:
                         out.write(
@@ -1529,7 +1553,9 @@ def main():
         )
         print(f"  Kodning som användes: {wt_encoding}")
         found_work_codes = used_work_codes & set(work_records.keys())
-        missing_work_count = len(used_work_codes - set(work_records.keys()))
+        not_in_list = used_work_codes - set(work_records.keys())
+        missing_work_count = sum(1 for c in not_in_list if re.fullmatch(r"\d+", c))
+        derived_work_count = len(not_in_list) - missing_work_count
         bucket_counts = defaultdict(int)
         for c in found_work_codes:
             bucket_counts[status_bucket(work_records[c]["status"])] += 1
@@ -1539,7 +1565,9 @@ def main():
             f"{bucket_counts['utgangen']} utgångna, "
             f"{bucket_counts['egen']} egna/lokala (E), "
             f"{bucket_counts['okant']} okänt värde, "
-            f"{missing_work_count} ej registrerade (av {len(used_work_codes)} unika)"
+            f"{missing_work_count} ej registrerade, "
+            f"{derived_work_count} egna koder med annat än siffror "
+            f"(av {len(used_work_codes)} unika)"
         )
 
     # --- Skriv rapport ---

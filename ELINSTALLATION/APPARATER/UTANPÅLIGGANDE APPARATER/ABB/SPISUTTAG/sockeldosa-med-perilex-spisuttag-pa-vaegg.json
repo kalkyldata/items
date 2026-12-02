@@ -33,7 +33,7 @@
       "tsk_construction_stage": "Montage apparater",
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 2.0,
-      "tsk_work_task_duration": 0.0,
+      "tsk_work_task_duration": 0.02,
       "tsk_material_number": "1534901",
       "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
       "tsk_material_type": "SV-ENR",

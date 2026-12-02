@@ -1,6 +1,6 @@
 {
   "itm_name": "VÄGGSKÅP 19 TUM",
-  "itm_description": "",
+  "itm_description": "OBESTYCKAT VÄGGSKÅP 19 TUM 12 HÖJDENHETER. INKLUSIVE UPPSTÄLLNING, MONTAGE OCH INKOPPLING AV POTENTIALUTJÄMNING.",
   "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/e2580710.jpg",
   "itm_keywords": [
     "DATASTATIV OCH DATASKÅP",
@@ -191,7 +191,7 @@
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.18,
       "tsk_material_number": "1544077",
-      "tsk_material_name": "SKRUV T6S 8X65  FZV",
+      "tsk_material_name": "SKRUV T6S 8X65 FZV",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 4.0,
       "tsk_material_user_price": 2.5,

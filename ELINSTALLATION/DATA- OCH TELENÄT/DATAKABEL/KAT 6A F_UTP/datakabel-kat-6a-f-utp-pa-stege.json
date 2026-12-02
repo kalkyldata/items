@@ -2,7 +2,12 @@
   "itm_name": "DATAKABEL KAT 6A F/UTP PÅ STEGE",
   "itm_description": "HALOGENFRI DATAKABEL KAT 6A F/UTP PÅ VERTIKAL ELLER HORISONTELL KABELSTEGE ELLER KABELHYLLA INKLUSIVE BUNTBAND.",
   "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/kat6afutp.jpg",
-  "itm_keywords": [],
+  "itm_keywords": [
+    "FUTP",
+    "FOLIESKÄRM",
+    "KABELSTEGE",
+    "KABELHYLLA"
+  ],
   "itm_quantity": 1,
   "itm_comments": [],
   "itm_tasks": [
@@ -16,7 +21,7 @@
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.02,
       "tsk_material_number": "4933730",
-      "tsk_material_name": "KAT 6A F/UTP 4P BL? T1000",
+      "tsk_material_name": "KAT 6A F/UTP 4P BLÅ T1000",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
       "tsk_material_user_price": 8.0,
