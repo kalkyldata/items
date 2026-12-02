@@ -1,0 +1,47 @@
+---
+description: Fält, filnamn och uppslag när en kalkylartikel-JSON skrivs eller ändras
+globs: "**/*.json"
+alwaysApply: false
+---
+
+# Kalkylartikel-JSON
+
+Roten är ett objekt. `itm_name` krävs. Arbetet ligger i `itm_tasks`. Utelämna `itm_id` och `tsk_id`. Tal skrivs med punkt och utan citattecken: `0.11`, aldrig `"0,11"`.
+
+Filnamn: små bokstäver, bindestreck, `å/ä` som `a`, `ö` som `o`, inga mellanslag. En fil per artikel. Lägg filen i mappen för arbetet, i samma gren som liknande artiklar.
+
+Vid `SV-ATL`: fyll `tsk_work_code` när en kod finns, och sätt `tsk_work_task_duration` som reserv. Saknas kod och raden ska ha tid, använd `Övrig tid` och skriv tiden själv. En rad utan tid har tom kod och duration `0`.
+
+Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_amount` är åtgång per utförd uppgift, i samma enhet som priset. Ett styck ur ett 100-pack är `0.01`. Saknas nummer, använd `Övrigt material` och ange namn och pris.
+
+Sätt `tsk_construction_stage` och `tsk_resource_type` så raden kan grupperas. Återanvänd värden från artiklar i samma mapp.
+
+Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Använd dem när en tid, mängd eller härledd kod behöver kunna kontrolleras. `text` ska ange samma kod och tid som fälten. `tsk_comments` visas inte; lägg inte förklaringar där.
+
+Behåll `itm_keywords` som redan finns. Lägg till ord en elektriker skulle söka på.
+
+```json
+{
+  "itm_name": "EXQ 3G1,5 I RÖR PÅ PLATTBÄRLAG",
+  "itm_keywords": ["KABEL", "EXQ"],
+  "itm_comments": [
+    { "text": "Arbetskod 207510103: inst kabel i rör t.o.m. 2,5 mm², 0,03 tim/m." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "VP-RÖR 20",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206501112",
+      "tsk_work_task_duration": 0.06,
+      "tsk_total_quantity": 1,
+      "tsk_quantity_unit": "m",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_number": "1416753",
+      "tsk_material_amount": 1,
+      "tsk_material_user_price": 55.0,
+      "tsk_construction_stage": "Kanalisation i platta/mark",
+      "tsk_resource_type": "Elektriker"
+    }
+  ]
+}
+```

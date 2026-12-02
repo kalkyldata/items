@@ -1,0 +1,20 @@
+---
+description: Kalkyldatas begrepp och kalkylnivåer när artiklar i det här repot ändras
+alwaysApply: true
+---
+
+# Kalkyldata
+
+En kalkylartikel är en mall. I en kalkyl kopieras dess uppgifter. Ändringar i kalkylen ändrar inte filen.
+
+Nivåer: kalkyl `prj_*`, del `prt_*`, kalkylartikel `itm_*`, uppgift `tsk_*`. I användartext: kalkylartikel och uppgift. I JSON behålls prefixen.
+
+Arbete med kod: `tsk_work_type` `SV-ATL` och `tsk_work_code` mot Elektrikernas ackordstidslista 2019. Egen tid: `Övrig tid` och eget värde i `tsk_work_task_duration`.
+
+Material med E-nummer: `tsk_material_type` `SV-ENR` och `tsk_material_number`. Eget material: `Övrigt material`, eget namn och pris.
+
+`itm_quantity` multiplicerar hela artikelns tid och material. Uppgiftens tid = `tsk_total_quantity` × `tsk_work_task_duration`. Uppgiftens material = `tsk_total_quantity` × `tsk_material_amount` × `tsk_material_user_price`. Summor skrivs inte in i filen.
+
+Ackordstidslistan är uppdelad lista, del, grupp, rad och tillägg. Koden `208502101` är lista 20, del 8, grupp 502, rad 10, tillägg 1. En kod som listan anger per tio meter räknas om till per meter genom en egen kod eller `Övrig tid`, och förklaras i `itm_comments`.
+
+Utförlig källa: `AGENTS.md` och https://kalkyldata.github.io/docs-kalkyldata/avancerat/json-format/
