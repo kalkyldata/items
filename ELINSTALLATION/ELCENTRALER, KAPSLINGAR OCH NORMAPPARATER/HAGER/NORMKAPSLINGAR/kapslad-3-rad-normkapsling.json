@@ -7,7 +7,11 @@
     "ELCENTRAL"
   ],
   "itm_quantity": 1,
-  "itm_comments": [],
+  "itm_comments": [
+    {
+      "text": "ANSLÅ GRUPPFÖRTECKNING: egen tid 0,05 tim, arbetstyp Övrig tid. Ingen kod i ackordstidslistan."
+    }
+  ],
   "itm_tasks": [
     {
       "tsk_name": "MONTERA MÄRKSKYLT",
@@ -45,7 +49,7 @@
     },
     {
       "tsk_name": "ANSLÅ GRUPPFÖRTECKNING",
-      "tsk_work_type": "SV-ATL",
+      "tsk_work_type": "Övrig tid",
       "tsk_work_code": "",
       "tsk_work_description": "0",
       "tsk_construction_stage": "Montage apparater",
