@@ -21,7 +21,7 @@
       "tsk_work_code": "2012515101",
       "tsk_work_type": "SV-ATL",
       "tsk_material_url": "",
-      "tsk_material_name": "KABELSTEGE  MP-TS 600 MM 6 M SENDZ",
+      "tsk_material_name": "KABELSTEGE MP-TS 600 MM 6 M SENDZ",
       "tsk_material_type": "SV-ENR",
       "tsk_quantity_unit": "st",
       "tsk_resource_type": "Electrician",
@@ -35,7 +35,7 @@
       "tsk_material_user_price": 3710
     },
     {
-      "tsk_name": "BÄROK 600 mm INOMHUS ",
+      "tsk_name": "BÄROK 600 mm INOMHUS",
       "tsk_comments": [],
       "tsk_work_code": "2012522152",
       "tsk_work_type": "SV-ATL",
@@ -78,7 +78,7 @@
       "tsk_work_code": "2012526100",
       "tsk_work_type": "SV-ATL",
       "tsk_material_url": "",
-      "tsk_material_name": "—",
+      "tsk_material_name": "",
       "tsk_material_type": "SV-ENR",
       "tsk_quantity_unit": "st",
       "tsk_resource_type": "Electrician",

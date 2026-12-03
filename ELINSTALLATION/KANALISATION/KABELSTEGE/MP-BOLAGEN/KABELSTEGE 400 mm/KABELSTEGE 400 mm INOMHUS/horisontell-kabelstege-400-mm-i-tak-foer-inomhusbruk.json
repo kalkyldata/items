@@ -25,7 +25,7 @@
       "tsk_total_quantity": 1,
       "tsk_work_task_duration": 0.09,
       "tsk_material_number": "1115049",
-      "tsk_material_name": "KABELSTEGE  MP-TS 400 MM 6 M SENDZ",
+      "tsk_material_name": "KABELSTEGE MP-TS 400 MM 6 M SENDZ",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 0.17,
       "tsk_material_user_price": 3035,
@@ -35,7 +35,7 @@
       "tsk_material_url": ""
     },
     {
-      "tsk_name": "BÄROK 400 mm INOMHUS ",
+      "tsk_name": "BÄROK 400 mm INOMHUS",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "2012522152",
       "tsk_work_description": "BÄROK PÅ PENDEL STÅL EXKL BORR",
@@ -82,7 +82,7 @@
       "tsk_total_quantity": 0.5,
       "tsk_work_task_duration": 0.03,
       "tsk_material_number": "",
-      "tsk_material_name": "—",
+      "tsk_material_name": "",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 0,
       "tsk_material_user_price": 0,
