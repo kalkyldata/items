@@ -1,5 +1,5 @@
 {
-  "itm_name": "HALOGENFRITT VP-RÖR 16 mm I UNDERTAK ",
+  "itm_name": "HALOGENFRITT VP-RÖR 16 mm I UNDERTAK",
   "itm_description": "HALOGENFRITT VP-RÖR 16 mm I UNDERTAK INKLUSIVE KLAMMER.",
   "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/vprorhf.jpg",
   "itm_keywords": [
@@ -15,7 +15,7 @@
   "itm_comments": [],
   "itm_tasks": [
     {
-      "tsk_name": "SKARVMUFF 16 ",
+      "tsk_name": "SKARVMUFF 16",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "",
       "tsk_work_description": "",
