@@ -1,0 +1,38 @@
+{
+  "itm_name": "SHELLY DIMMER PRO 1PM WIFI PÅ DIN-SKENA",
+  "itm_description": "WiFi-styrd 1-kanals DIN-dimmer med effektmätning, typ Pro Dimmer 1PM. Dimbar LED upp till 200 W per utgång. Två ingångar. LAN och WiFi.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "DIMMER",
+    "DIN",
+    "PRO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1361123, typ Pro Dimmer 1PM. Arbetskod 209515100, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DIMMER PRO 1PM PÅ DIN-SKENA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1361123",
+      "tsk_material_name": "DIMMER PRO 1PM WIFI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 700.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

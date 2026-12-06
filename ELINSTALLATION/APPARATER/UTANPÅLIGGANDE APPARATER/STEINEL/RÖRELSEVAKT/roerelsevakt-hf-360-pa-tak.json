@@ -1,0 +1,55 @@
+{
+  "itm_name": "RÖRELSEVAKT HF 360 PÅ TAK",
+  "itm_description": "RÖRELSEVAKT STEINEL HF 360 II, UTANPÅLIGGANDE PÅ TAK. MIKROVÅGSSENSOR SOM UTAN FÖRDRÖJNING KÄNNER GÅENDE PERSONER RUNT SENSORN. TILL- OCH FRÅN.",
+  "itm_image": "",
+  "itm_keywords": [
+    "UTANPÅLIGGANDE APPARATER",
+    "STEINEL",
+    "HF 360 II COM1 AP",
+    "HF",
+    "MIKROVÅG",
+    "RÖRELSEVAKT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1301568, typ 64440, HF 360 II COM1 AP. Arbetskod 208502101, 0,18 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 286.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "RÖRELSEVAKT HF 360 PÅ TAK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502101",
+      "tsk_work_description": "UTVÄNDIG APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.18,
+      "tsk_material_number": "1301568",
+      "tsk_material_name": "RÖRELSEVAKT HF 360",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 5100.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

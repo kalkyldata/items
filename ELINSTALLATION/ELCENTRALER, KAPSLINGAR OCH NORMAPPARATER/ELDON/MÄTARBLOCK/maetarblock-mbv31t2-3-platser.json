@@ -1,0 +1,121 @@
+{
+  "itm_name": "MÄTARBLOCK MBV31T2 3 PLATSER",
+  "itm_description": "KOMPAKT MÄTARBLOCK, 3 PLATSER I EN KOLUMN, 1-3 POL. RÖRINSTALLATION. INKLUSIVE SEX FÄSTSKRUV OCH NIO SÄKRINGSSATSER DII 20 A, TRE PER PLATS. INKLUSIVE PLASTFICKA FÖR GRUPPFÖRTECKNING. ELMÄTAREN INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "MÄTARBLOCK",
+    "ELDON",
+    "MBV31T2",
+    "MÄTARCENTRAL"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Anslå gruppförteckning ingår i arbetskoden."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MÄTARBLOCK MBV31T2 3 PLATSER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209502120",
+      "tsk_work_description": "MÄTARBLOCK 3 MÄTARPLATSER RÖR INST",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 1.6,
+      "tsk_material_number": "2241154",
+      "tsk_material_name": "MÄTARBLOCK MBV31T2",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 17155.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X45",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 6.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534904",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X45",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 368.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "DIAZEDPROPP DII 20 A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209592100",
+      "tsk_work_description": "SÄKRINGSDETALJER",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 9.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "2009021",
+      "tsk_material_name": "DIAZEDSÄKRING GG DII 20A",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 35.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "PROPPHUV DII",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 9.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2001120",
+      "tsk_material_name": "PROPPHUV DII SKAKSÄKER",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 207.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "PASSDEL DII 20 A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 9.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2000590",
+      "tsk_material_name": "PASSDEL DII 20A",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 42.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ANSLÅ GRUPPFÖRTECKNING",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2281727",
+      "tsk_material_name": "PLASTFICKA A5 GRUPPFÖRTECKNING",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.1,
+      "tsk_material_user_price": 1205.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

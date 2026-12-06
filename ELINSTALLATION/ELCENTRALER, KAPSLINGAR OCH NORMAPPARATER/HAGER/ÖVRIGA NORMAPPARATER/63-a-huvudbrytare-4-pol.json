@@ -1,0 +1,38 @@
+{
+  "itm_name": "63 A HUVUDBRYTARE 4-POL",
+  "itm_description": "4-POLIG 63 A STRÖMSTÄLLARE PÅ DINSKENA, FYRA MODULER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ÖVRIGA NORMAPPARATER",
+    "LASTBRYTARE",
+    "DIN-MONTERAD",
+    "HAGER",
+    "SBN463",
+    "HUVUDBRYTARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "HAS har ingen 4-polig 63 A."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "63 A HUVUDBRYTARE 4-POL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "2106020",
+      "tsk_material_name": "STRÖMSTÄLLARE SBN463 63A 4-POL",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2860.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

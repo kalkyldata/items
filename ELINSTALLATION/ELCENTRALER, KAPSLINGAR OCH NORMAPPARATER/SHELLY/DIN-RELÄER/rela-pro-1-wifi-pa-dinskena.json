@@ -1,0 +1,38 @@
+{
+  "itm_name": "SHELLY RELÄ PRO 1 WIFI PÅ DIN-SKENA",
+  "itm_description": "WiFi-styrt 1-kanals 16 A DIN-relä med potentialfri kontakt, typ Pro 1. LAN och WiFi. Två ingångar för strömställare.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "RELÄ",
+    "DIN",
+    "PRO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1302011, typ Pro 1. Arbetskod 209515100, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "RELÄ PRO 1 PÅ DIN-SKENA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1302011",
+      "tsk_material_name": "RELÄ PRO 1 WIFI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 700.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

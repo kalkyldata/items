@@ -1,0 +1,36 @@
+{
+  "itm_name": "EFFEKTUTÖKARE LUD12-230V",
+  "itm_description": "Effektutökare för DIN-skena, 1 modul. MOSFET 400 W. Kräver nolla. Kopplas till dimmer EUD12D-UC för att öka lasten på samma eller flera belysningsgrupper.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Eltako",
+    "Dimmer",
+    "Effektutökare",
+    "DIN"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1377070, typ LUD12-230V. Kopplas till EUD12D-UC. Arbetskod 209515100, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "LUD12-230V",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1377070",
+      "tsk_material_name": "EFFEKTUTÖKARE LUD12-230V",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 735.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

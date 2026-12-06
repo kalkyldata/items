@@ -16,9 +16,9 @@ Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_
 
 Sätt `tsk_construction_stage` och `tsk_resource_type` så raden kan grupperas. Återanvänd värden från artiklar i samma mapp.
 
-Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Använd dem när en tid, mängd eller härledd kod behöver kunna kontrolleras. `text` ska ange samma kod och tid som fälten. `tsk_comments` visas inte; lägg inte förklaringar där.
+Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Skriv bara det som inte framgår av artikeln, till exempel i beskrivningen eller uppgifterna, eller det som behöver ett förtydligande. En mening. Ange inte reservpris för material med E-nummer, `SV-ENR`. `tsk_comments` visas inte; lägg inte förklaringar där.
 
-Behåll `itm_keywords` som redan finns. Lägg till ord en elektriker skulle söka på. Tillverkarens typbeteckning ska vara ett av sökorden, till exempel `IS 2160` eller `IR180 COM1`.
+Behåll `itm_keywords` som redan finns. Tillverkarens typbeteckning ska vara ett av sökorden, till exempel `IS 2160` eller `IR180 COM1`. Lägg till högst ett par ord som en elektriker skulle söka på, utöver typbeteckning och det som redan står i namnet.
 
 ```json
 {

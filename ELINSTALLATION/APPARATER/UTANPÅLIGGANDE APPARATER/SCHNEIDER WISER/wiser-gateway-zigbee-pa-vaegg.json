@@ -1,0 +1,56 @@
+{
+  "itm_name": "WISER GATEWAY ZIGBEE PÅ VÄGG",
+  "itm_description": "UTANPÅLIGGANDE GATEWAY TYP CCT501801, WISER HUB GEN II, PÅ BETONG- ELLER TRÄVÄGG INKLUSIVE FÄSTMATERIAL. ZIGBEE MOT APPARATERNA OCH WIFI MOT APPEN. NÄTADAPTER INGÅR. IP20. MÅTT 123X103X24 MM. APPSTYRNING AV ÖVRIGA WISER-APPARATER KRÄVER DEN HÄR ARTIKELN. SCHNEIDER WISER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "UTANPÅLIGGANDE APPARATER",
+    "Iot",
+    "SCHNEIDER",
+    "WISER",
+    "ZIGBEE",
+    "WIFI",
+    "GATEWAY"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1790043, typ CCT501801. Arbetskod 208502101, 0,18 tim. Fästmaterial som utanpåliggande apparat på vägg. Nätadapter ingår."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 286.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "GATEWAY PÅ VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502101",
+      "tsk_work_description": "UTVÄNDIG APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.18,
+      "tsk_material_number": "1790043",
+      "tsk_material_name": "GATEWAY WISER HUB GEN II",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1320.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

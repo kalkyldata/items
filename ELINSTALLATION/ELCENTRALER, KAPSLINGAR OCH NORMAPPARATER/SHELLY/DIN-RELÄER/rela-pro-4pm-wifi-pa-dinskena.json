@@ -1,0 +1,39 @@
+{
+  "itm_name": "SHELLY RELÄ PRO 4PM WIFI PÅ DIN-SKENA",
+  "itm_description": "WiFi-styrt 4-kanals DIN-relä med effektmätning, typ Pro 4PM. 4x16 A, max 40 A totalt. Matas från en fas. LAN och WiFi.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "RELÄ",
+    "DIN",
+    "PRO",
+    "EFFEKTMÄTNING"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1302016, typ Pro 4PM. Arbetskod 209515100, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "RELÄ PRO 4PM PÅ DIN-SKENA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1302016",
+      "tsk_material_name": "RELÄ PRO 4PM WIFI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1200.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

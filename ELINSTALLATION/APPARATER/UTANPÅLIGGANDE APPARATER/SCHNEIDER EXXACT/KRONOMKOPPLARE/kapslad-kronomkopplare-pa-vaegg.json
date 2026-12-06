@@ -1,0 +1,55 @@
+{
+  "itm_name": "KAPSLAD KRONOMKOPPLARE PÅ VÄGG",
+  "itm_description": "UTANPÅLIGGANDE KRONOMKOPPLARE KAPSLAD IP44 PÅ BETONG- ELLER TRÄVÄGG INKLUSIVE FÄSTMATERIAL. SCHNEIDER EXXACT.",
+  "itm_image": "",
+  "itm_keywords": [
+    "UTANPÅLIGGANDE APPARATER",
+    "FUKTSKYDDAT",
+    "DAMMSKYDDAT",
+    "KRON OMKOPPLARE",
+    "SCHNEIDER",
+    "EXXACT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1820107, typ WDE002974. Arbetskod 208502103, 0,21 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 286.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KAPSLAD KRONOMKOPPLARE PÅ VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502103",
+      "tsk_work_description": "UTVÄNDIG APPARAT KAPSLAD",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.21,
+      "tsk_material_number": "1820107",
+      "tsk_material_name": "STRÖMSTÄLLARE KRON IP44 EXXACT UTV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 757.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

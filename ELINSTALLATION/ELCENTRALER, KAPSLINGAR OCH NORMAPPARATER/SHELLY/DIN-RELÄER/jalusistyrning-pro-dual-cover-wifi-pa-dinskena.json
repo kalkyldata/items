@@ -1,0 +1,38 @@
+{
+  "itm_name": "SHELLY JALUSISTYRNING PRO DUAL COVER WIFI PÅ DIN-SKENA",
+  "itm_description": "WiFi-styrd DIN-enhet för två tvåvägsmotorer, typ Pro Dual Cover PM. Upp till 16 A per kanal, med energi- och spänningsmätning. Fyra utgångar och fyra ingångar. LAN och WiFi.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "JALUSI",
+    "DIN",
+    "PRO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1893212, typ Pro Dual Cover PM. Arbetskod 209515100, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "JALUSISTYRNING PRO DUAL COVER PÅ DIN-SKENA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1893212",
+      "tsk_material_name": "JALUSISTYRNING PRO DUAL COVER",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1040.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "itm_name": "KOPPLINGSDOSA LOCUS 5 PÅ VÄGG ELLER I TAK",
+  "itm_description": "UTANPÅLIGGANDE KOPPLINGSDOSA I LÄTTMETALL, IP67, FEM UTGÅNGAR M25, PÅ VÄGG ELLER I TAK. INKLUSIVE FÄSTSKRUV OCH TRE METALLFÖRSKRUVNINGAR. TVÅ UTGÅNGAR TÄCKS AV MEDFÖLJANDE TÄCKPLUGGAR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "UTANPÅLIGGANDE DOSOR",
+    "GARO",
+    "JBL 5",
+    "LOCUS",
+    "IP67",
+    "M25",
+    "KOPPLINGSDOSA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "93 x 87,5 mm."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KOPPLINGSDOSA LOCUS 5",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206538187",
+      "tsk_work_description": "DOSA T O M 145 MM OAVSETT UNDERL.",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "1438395",
+      "tsk_material_name": "KOPPLINGSDOSA LOCUS 5",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1680.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "METALLFÖRSKRUVNING M25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2010534100",
+      "tsk_work_description": "MONT I DRAGAVLASTNING",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "1457874",
+      "tsk_material_name": "FÖRSKRUVNING M25 METALL IP67",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.5,
+      "tsk_material_user_price": 798.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 286.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
