@@ -21,7 +21,7 @@ Reglerna upprepar bara det som behövs för att skriva en korrekt fil. Docs-sajt
 
 1. Läs `.cursor/rules/`.
 2. Behåll befintliga sökord, kommentarer och reservvärden om uppgiften inte uttryckligen gäller dem.
-3. Håll `itm_comments` kort. Bara det som inte framgår av artikeln, eller ett förtydligande. Ange inte reservpris för `SV-ENR`. I `itm_keywords`, högst ett par sökord som en elektriker använder, utöver typbeteckning.
+3. Håll `itm_comments` kort. Bara det som inte framgår av artikeln, eller ett förtydligande. Ange inte reservpris för `SV-ENR`. `itm_name`, `itm_description` och `itm_keywords` söks tillsammans. Upprepa inte i sökorden sådant som redan står i namn eller beskrivning. Högst ett par extra sökord som en elektriker använder.
 4. Kontrollera JSON mot https://kalkyldata.github.io/docs-kalkyldata/avancerat/validera-json/
 
 ## Källor
