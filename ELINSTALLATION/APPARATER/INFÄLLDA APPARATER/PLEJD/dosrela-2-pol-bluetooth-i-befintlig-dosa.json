@@ -1,0 +1,34 @@
+{
+  "itm_name": "PLEJD DOSRELÄ 2-POL BLUETOOTH I BEFINTLIG DOSA",
+  "itm_description": "DOSRELÄ TYP REL-01-2P MONTERAD I BEFINTLIG APPARATDOSA. RELÄ MED 1-POLIG BRYTNING UPP TILL 16 A ELLER 2-POLIG BRYTNING UPP TILL 13 A. TVÅ SEPARATA INGÅNGAR FÖR STYRNING GENOM ÅTERFJÄDRANDE TRYCKKNAPP, STRÖMSTÄLLARE ELLER RÖRELSEVAKT. PRODUKTEN KAN STYRAS AUTOMATISKT GENOM INBYGGDA TIDSFUNKTIONER SOM ASTRO- OCH VECKOUR, SAMT TRÅDLÖST VIA APPEN ELLER GENOM ANDRA PRODUKTER FRÅN PLEJD.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "PLEJD"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1377709, typ REL-01-2P. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DOSRELÄ 2-POL BLUETOOTH I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1377709",
+      "tsk_material_name": "RELÄ 2-POL 16A MESH BLUETOOTH",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 888.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

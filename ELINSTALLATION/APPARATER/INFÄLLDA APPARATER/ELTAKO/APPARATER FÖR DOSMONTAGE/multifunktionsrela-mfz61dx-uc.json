@@ -1,0 +1,37 @@
+{
+  "itm_name": "MULTIFUNKTIONSRELÄ MFZ61DX-UC",
+  "itm_description": "TIDRELÄ MED 1 SLUTANDE KONTAKT 10 A MONTERAT I BEFINTLIG DOSA. TID INSTÄLLBAR 0,5 SEKUNDER TILL 1 TIMME. MULTISPÄNNING 8-230 V AC/DC. NOLLEDARE KAN ANSLUTAS FÖR BRYTNING I NOLLGENOMGÅNG.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Eltako",
+    "Dos",
+    "Dosmonterat",
+    "Tidrelä",
+    "Multifunktionsrelä"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 4003166, typ MFZ61DX-UC. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MFZ61DX-UC",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "4003166",
+      "tsk_material_name": "TIDRELÄ DOS MFZ61DX-UC",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_material_user_price": 655.0,
+      "tsk_comments": []
+    }
+  ]
+}

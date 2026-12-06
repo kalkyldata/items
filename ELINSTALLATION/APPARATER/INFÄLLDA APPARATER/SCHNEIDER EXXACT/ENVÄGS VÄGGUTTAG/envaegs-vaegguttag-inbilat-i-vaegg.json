@@ -1,0 +1,70 @@
+{
+  "itm_name": "ENVÄGS VÄGGUTTAG INBILAT I VÄGG",
+  "itm_description": "INFÄLLT ENVÄGS TVÅPOLIGT VÄGGUTTAG 230 V MED JORD I APPARATDOSA INBILAD MED MASKIN I BETONGVÄGG INKLUSIVE HALOGENFRI APPARATDOSA. SCHNEIDER EXXACT.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ENPOLIGA VÄGGUTTAG",
+    "ENPOLIGT VÄGGUTTAG INBILAT I VÄGG",
+    "SCHNEIDER",
+    "EXXACT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1822441, typ WDE002401. E-nummer 1820276, typ WDE002176. Arbetskod 206538100, 0,14 tim. Arbetskod 208502100, 0,12 tim. Ramen har ingen egen tid. Apparattiden ligger på arbetskod 208502100."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "APPARATDOSA ENKEL- OCH DUBBELGIPS",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206538100",
+      "tsk_work_description": "DOSA 80 MM INBILAD BETONG M",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1422242",
+      "tsk_material_name": "A-DOSA 13/26 U. TILLBEHÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 57.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "RAM 1-FACK BASIC",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1822441",
+      "tsk_material_name": "RAM 1-FACK BASIC EXXACT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 95.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ENVÄGS VÄGGUTTAG MED JORD",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1820276",
+      "tsk_material_name": "VÄGGUTTAG 1-VÄG EXXACT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 341.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

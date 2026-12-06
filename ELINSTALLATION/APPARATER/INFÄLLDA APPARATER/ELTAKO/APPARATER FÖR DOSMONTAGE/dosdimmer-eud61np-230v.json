@@ -1,0 +1,38 @@
+{
+  "itm_name": "DOSDIMMER EUD61NP-230V",
+  "itm_description": "UNIVERSALDIMMER UTAN NOLLA MONTERAD I BEFINTLIG DOSA. FÖR DIMBARA LASTER UPP TILL 400 W. MINSTA LAST 20 W. STYRS MED ÅTERFJÄDRANDE TRYCKKNAPP ELLER STRÖMSTÄLLARE. MINSTA LJUSSTYRKA OCH DIMRINGSHASTIGHET KAN STÄLLAS IN.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Eltako",
+    "Dos",
+    "Dosmonterat",
+    "Dimmer",
+    "Tryckknappsdimmer",
+    "Utan nolla"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1377052, typ EUD61NP-230V. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "EUD61NP-230V",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1377052",
+      "tsk_material_name": "DOSDIMMER UNI UTAN NOLLA",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 655.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
