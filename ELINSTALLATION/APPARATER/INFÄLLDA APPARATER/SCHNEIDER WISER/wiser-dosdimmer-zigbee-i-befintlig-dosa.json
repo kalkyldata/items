@@ -1,0 +1,37 @@
+{
+  "itm_name": "WISER DOSDIMMER ZIGBEE I BEFINTLIG DOSA",
+  "itm_description": "UNIVERSALDIMMER TYP CCT5010-0003 MONTERAD I BEFINTLIG APPARATDOSA. FUNGERAR MED ELLER UTAN NEUTRALLEDARE. ZIGBEE 3.0. LED UPP TILL 200 W, GLÖD OCH HALOGEN 230 V UPP TILL 300 W, HALOGEN MED ELEKTRONISK TRANSFORMATOR UPP TILL 300 W. LOKAL TRYCKKNAPP FUNGERAR UTAN GATEWAY. APPEN KRÄVER GATEWAY. MÅTT 45X45X18,5 MM.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SCHNEIDER",
+    "WISER",
+    "ZIGBEE",
+    "DIMMER"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1360938, typ CCT5010-0003. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DOSDIMMER ZIGBEE I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1360938",
+      "tsk_material_name": "DOSDIMMER ZIGBEE LED",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 740.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "itm_name": "SHELLY DOSDIMMER GEN4 WIFI I BEFINTLIG DOSA",
+  "itm_description": "UNIVERSALDIMMER TYP DIMMER GEN4 MONTERAD I BEFINTLIG APPARATDOSA. FUNGERAR UTAN NEUTRALLEDARE, MINST 20 W LAST ELLER BYPASS. WIFI, ZIGBEE OCH BLUETOOTH. DIMBAR LED UPP TILL 150 W, GLÖD OCH HALOGEN UPP TILL 200 W. TVÅ INGÅNGAR FÖR TRYCKKNAPP ELLER STRÖMSTÄLLARE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "DIMMER",
+    "UTAN NOLLA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1361330, typ Dimmer Gen4. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DOSDIMMER GEN4 I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1361330",
+      "tsk_material_name": "DIMMER GEN4 WIFI ZIGBEE",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 450.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

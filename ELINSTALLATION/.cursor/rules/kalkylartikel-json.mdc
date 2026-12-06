@@ -12,13 +12,13 @@ Filnamn: små bokstäver, bindestreck, `å/ä` som `a`, `ö` som `o`, inga mella
 
 Vid `SV-ATL`: fyll `tsk_work_code` när en kod finns, och sätt `tsk_work_task_duration` som reserv. Saknas kod och raden ska ha tid, använd `Övrig tid` och skriv tiden själv. En rad utan tid har tom kod och duration `0`. En arbetskod får innehålla annat än siffror, till exempel `2020759-UTP`. Kontrollen varnar inte för det.
 
-Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_amount` är åtgång per utförd uppgift, i samma enhet som priset. Ett styck ur ett 100-pack är `0.01`. Saknas nummer, använd `Övrigt material` och ange namn och pris.
+Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_amount` är åtgång per utförd uppgift, i samma enhet som priset. Ett styck ur ett 100-pack är `0.01`. Saknas nummer, använd `Övrigt material` och ange namn och pris. `tsk_material_user_price` är reservpris och får inte vara 0. Saknas listpris, sätt ett rimligt pris från en liknande artikel eller ett aktuellt butikspris.
 
 Sätt `tsk_construction_stage` och `tsk_resource_type` så raden kan grupperas. Återanvänd värden från artiklar i samma mapp.
 
 Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Använd dem när en tid, mängd eller härledd kod behöver kunna kontrolleras. `text` ska ange samma kod och tid som fälten. `tsk_comments` visas inte; lägg inte förklaringar där.
 
-Behåll `itm_keywords` som redan finns. Lägg till ord en elektriker skulle söka på.
+Behåll `itm_keywords` som redan finns. Lägg till ord en elektriker skulle söka på. Tillverkarens typbeteckning ska vara ett av sökorden, till exempel `IS 2160` eller `IR180 COM1`.
 
 ```json
 {

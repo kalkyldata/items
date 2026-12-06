@@ -1,0 +1,62 @@
+{
+  "itm_name": "WISER STRÖMSTÄLLARE ZIGBEE INBILAD I VÄGG",
+  "itm_description": "EXXACT STRÖMSTÄLLARE TYP WDE002348, VIT, 10 A. ZIGBEE 3.0. KRÄVER NEUTRALLEDARE. LED 200 W, RESISTIV LAST 2200 W, HALOGEN 230 V 2000 W, ELEKTRONISK TRANSFORMATOR 1050 VA, KONVENTIONELL TRANSFORMATOR 500 VA, MOTORLAST 1000 VA. KOMPLETTERAS MED EXXACT-RAM. LOKAL STYRNING FUNGERAR UTAN GATEWAY. APPEN KRÄVER GATEWAY. I APPARATDOSA INBILAD MED MASKIN I BETONGVÄGG INKLUSIVE HALOGENFRI APPARATDOSA. SCHNEIDER WISER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "OMKOPPLARE OCH TRYCKKNAPPAR",
+    "INBILAT",
+    "INBILNING",
+    "INFRÄST",
+    "URFRÄST",
+    "FRÄST",
+    "FRÄSA",
+    "FRÄSA IN",
+    "FRÄSNING",
+    "SCHNEIDER",
+    "WISER",
+    "ZIGBEE",
+    "Iot"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1820423, typ WDE002348. Apparat arbetskod 208502100, 0,12 tim. Dosa arbetskod 206538100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "APPARATDOSA ENKEL- OCH DUBBELGIPS",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206538100",
+      "tsk_work_description": "DOSA 80 MM INBILAD BETONG M",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1422242",
+      "tsk_material_name": "A-DOSA 13/26 U. TILLBEHÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 57.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "STRÖMSTÄLLARE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1820423",
+      "tsk_material_name": "STRÖMSTÄLLARE ZIGBEE EXXACT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 720.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

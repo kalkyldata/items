@@ -1,0 +1,56 @@
+{
+  "itm_name": "NÄRVARODETEKTOR IR QUATTRO DALI I TAK",
+  "itm_description": "NÄRVARODETEKTOR STEINEL CONTROL PRO IR QUATTRO, INFÄLLD I TAK. PIR-SENSOR MED HÖG KÄNSLIGHET FÖR STILLASITTANDE PERSONER. DALI. INFÄLLNINGSDOSA INGÅR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "STEINEL",
+    "IR QUATTRO",
+    "CONTROL PRO",
+    "PIR",
+    "DALI",
+    "NÄRVARODETEKTOR",
+    "INFÄLLD"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1300699, typ 52812. E-nummer 1300547, typ 002749, IR QUATTRO DALI. Arbetskod 208502100, 0,12 tim. Infällningsdosan har ingen egen tid. Apparattiden ligger på arbetskod 208502100."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "INFÄLLNADSDOSA CONTROL PRO",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1300699",
+      "tsk_material_name": "INFÄLLNADSDOSA CONTROL PRO",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 468.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "NÄRVARODETEKTOR IR QUATTRO DALI I TAK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1300547",
+      "tsk_material_name": "NÄRVARODETEKTOR IR QUATTRO DALI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6375.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

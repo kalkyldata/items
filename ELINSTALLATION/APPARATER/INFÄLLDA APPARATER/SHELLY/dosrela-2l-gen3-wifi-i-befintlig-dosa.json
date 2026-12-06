@@ -1,0 +1,37 @@
+{
+  "itm_name": "SHELLY DOSRELÄ 2L GEN3 WIFI I BEFINTLIG DOSA",
+  "itm_description": "DOSRELÄ TYP 2L GEN3 MONTERAD I BEFINTLIG APPARATDOSA. 2-KANALIGT RELÄ UTAN NEUTRALLEDARE. UTGÅNG 1 ÄR 1,2 A, UTGÅNG 2 ÄR 3 A. MATNING 220-240 V AC. MEDFÖLJANDE BYPASS PARALLELLT MED LASTEN, MINSTA LAST 5 W.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "RELÄ",
+    "UTAN NOLLA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1302151, typ 2L Gen3. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DOSRELÄ 2L GEN3 I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1302151",
+      "tsk_material_name": "RELÄ 2L GEN3 WIFI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 440.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

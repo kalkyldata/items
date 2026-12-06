@@ -1,0 +1,38 @@
+{
+  "itm_name": "SHELLY DOSRELÄ 2PM GEN4 WIFI I BEFINTLIG DOSA",
+  "itm_description": "DOSRELÄ TYP 2PM GEN4 MONTERAD I BEFINTLIG APPARATDOSA. 2 KANALER MED EFFEKTMÄTNING, UPP TILL 10 A PER KANAL OCH 16 A TOTALT. WIFI, BLUETOOTH OCH ZIGBEE. KAN STYRA TVÅ BELYSNINGAR ELLER EN TVÅVÄGS MOTOR. MATNING 24 V DC ELLER 110-240 V AC.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "RELÄ",
+    "EFFEKTMÄTNING",
+    "JALUSI"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1302154, typ 2PM Gen4. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DOSRELÄ 2PM GEN4 I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1302154",
+      "tsk_material_name": "RELÄ 2PM GEN4 WIFI ZIGBEE",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 350.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

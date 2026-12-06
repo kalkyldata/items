@@ -11,7 +11,7 @@ Nivåer: kalkyl `prj_*`, del `prt_*`, kalkylartikel `itm_*`, uppgift `tsk_*`. I 
 
 Arbete med kod: `tsk_work_type` `SV-ATL` och `tsk_work_code` mot Elektrikernas ackordstidslista 2019. Egen tid: `Övrig tid` och eget värde i `tsk_work_task_duration`.
 
-Material med E-nummer: `tsk_material_type` `SV-ENR` och `tsk_material_number`. Eget material: `Övrigt material`, eget namn och pris.
+Material med E-nummer: `tsk_material_type` `SV-ENR` och `tsk_material_number`. Eget material: `Övrigt material`, eget namn och pris. `tsk_material_user_price` är reservpris tills prislistan slås upp. Sätt aldrig 0. Använd ett rimligt pris i samma storleksordning som en liknande artikel eller ett aktuellt butikspris.
 
 `itm_quantity` multiplicerar hela artikelns tid och material. Uppgiftens tid = `tsk_total_quantity` × `tsk_work_task_duration`. Uppgiftens material = `tsk_total_quantity` × `tsk_material_amount` × `tsk_material_user_price`. Summor skrivs inte in i filen.
 

@@ -1,0 +1,37 @@
+{
+  "itm_name": "NÄRVARODETEKTOR IR 180 I BEFINTLIG DOSA",
+  "itm_description": "NÄRVARODETEKTOR STEINEL IR 180 COM1, VIT, I APPARATDOSA. PIR-SENSOR MED NÄRVAROZON NÄRA SENSORN OCH RÖRELSEDETEKTERING LÄNGRE UT. 1 KANAL. BEFINTLIG DOSA.",
+  "itm_image": "",
+  "itm_keywords": [
+    "STEINEL",
+    "IR180 COM1",
+    "PIR",
+    "NÄRVARODETEKTOR",
+    "BEFINTLIG DOSA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1300701, typ 29944, IR180 COM1 WE. Arbetskod 208502100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "NÄRVARODETEKTOR IR 180 I BEFINTLIG DOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1300701",
+      "tsk_material_name": "NÄRVARODETEKTOR IR 180",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3990.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

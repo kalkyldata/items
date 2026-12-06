@@ -1,0 +1,39 @@
+{
+  "itm_name": "WISER TRYCKDIMMER ZIGBEE I BEFINTLIG DOSA",
+  "itm_description": "EXXACT TRYCKDIMMER TYP WDE002960, VIT. ZIGBEE 3.0. MED NEUTRALLEDARE: LED RC 0-130 W, LED RL 0-80 W. KOMPLETTERAS MED EXXACT-RAM. LOKAL STYRNING FUNGERAR UTAN GATEWAY. APPEN KRÄVER GATEWAY. INSTALLERAD I BEFINTLIG DOSA. SCHNEIDER WISER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELEKTRONISKA VÄGGAPPARATER",
+    "LJUSREGLERING",
+    "DIMMER",
+    "SCHNEIDER",
+    "WISER",
+    "ZIGBEE",
+    "Iot"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1360782, typ WDE002960. Arbetskod 208502100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "TRYCKDIMMER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1360782",
+      "tsk_material_name": "TRYCKDIMMER ZIGBEE EXXACT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 820.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

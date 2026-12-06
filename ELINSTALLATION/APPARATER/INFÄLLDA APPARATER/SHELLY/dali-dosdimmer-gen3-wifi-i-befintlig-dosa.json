@@ -1,0 +1,37 @@
+{
+  "itm_name": "SHELLY DALI DOSDIMMER GEN3 WIFI I BEFINTLIG DOSA",
+  "itm_description": "DALI-STYRNING TYP DALI DIMMER GEN3 MONTERAD I BEFINTLIG APPARATDOSA. DALI-2 MED INBYGGD STRÖMFÖRSÖRJNING 10 MA, UPP TILL 5 DRIVDON. WIFI OCH BLUETOOTH. TVÅ INGÅNGAR FÖR STRÖMSTÄLLARE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "Iot",
+    "SHELLY",
+    "WIFI",
+    "DALI",
+    "DIMMER"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1361122, typ DALI Dimmer Gen3. Arbetskod 2011009100, 0,14 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "DALI DOSDIMMER GEN3 I APPARATDOSA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2011009100",
+      "tsk_work_description": "Skyddstransformator 12 V, dimmerpuckar, komplett monterad",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1361122",
+      "tsk_material_name": "DALI DIMMER GEN3 WIFI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 470.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

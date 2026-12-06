@@ -1,0 +1,57 @@
+{
+  "itm_name": "NÄRVARODETEKTOR DUALTECH I TAK",
+  "itm_description": "NÄRVARODETEKTOR STEINEL CONTROL PRO DUALTECH COM1, INFÄLLD I TAK. KOMBINERAR PIR OCH MIKROVÅG FÖR NÄRVARODETEKTERING. 1 KANAL. INFÄLLNINGSDOSA INGÅR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "STEINEL",
+    "DUALTECH COM1",
+    "CONTROL PRO",
+    "PIR",
+    "HF",
+    "MIKROVÅG",
+    "NÄRVARODETEKTOR",
+    "INFÄLLD"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1300699, typ 52812. E-nummer 1300400, typ 7997, DUALTECH COM1. Arbetskod 208502100, 0,12 tim. Infällningsdosan har ingen egen tid. Apparattiden ligger på arbetskod 208502100."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "INFÄLLNADSDOSA CONTROL PRO",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1300699",
+      "tsk_material_name": "INFÄLLNADSDOSA CONTROL PRO",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 468.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "NÄRVARODETEKTOR DUALTECH I TAK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1300400",
+      "tsk_material_name": "NÄRVARODETEKTOR DUALTECH",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 8200.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+---
+description: Kör check_json mot hela ELINSTALLATION innan något pushas, och påminn om det
+alwaysApply: true
+---
+
+# check_json innan push
+
+Innan en push av det här repot ska `check_json.py` köras mot hela `ELINSTALLATION`, inte bara de filer som just ändrats.
+
+Från rotmappen `items`:
+
+```
+python check_json.py --items-root ELINSTALLATION
+```
+
+Påminn användaren om kontrollen när en push är på väg, även om den inte nämns. Pusha inte förrän kontrollen är körd i den här sessionen och resultatet är redovisat.
+
+Strukturfel stoppar. Saknade E-nummer och arbetskoder som inte är aktiva ska nämnas innan push. Rapporten ligger i `private-data/` och ska inte committas.

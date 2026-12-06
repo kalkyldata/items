@@ -1,0 +1,35 @@
+{
+  "itm_name": "TRAPPOMKOPPLARE I BEFINTLIG DOSA",
+  "itm_description": "TRAPPOMKOPPLARE INSTALLERAD I BEFINTLIG DOSA. SCHNEIDER EXXACT.",
+  "itm_image": "",
+  "itm_keywords": [
+    "OMKOPPLARE OCH TRYCKKNAPPAR",
+    "SCHNEIDER",
+    "EXXACT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1822421, typ WDE002921. Arbetskod 208502100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "TRAPPOMKOPPLARE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1822421",
+      "tsk_material_name": "STRÖMSTÄLLARE TRAPP EXXACT BASIC",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 377.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

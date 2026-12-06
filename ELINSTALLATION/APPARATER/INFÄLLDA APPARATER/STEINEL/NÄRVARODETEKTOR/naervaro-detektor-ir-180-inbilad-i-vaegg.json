@@ -1,0 +1,61 @@
+{
+  "itm_name": "NÄRVARODETEKTOR IR 180 INBILAD I VÄGG",
+  "itm_description": "NÄRVARODETEKTOR STEINEL IR 180 COM1, VIT, I APPARATDOSA. PIR-SENSOR MED NÄRVAROZON NÄRA SENSORN OCH RÖRELSEDETEKTERING LÄNGRE UT. 1 KANAL. DOSA INBILAD I BETONGVÄGG.",
+  "itm_image": "",
+  "itm_keywords": [
+    "STEINEL",
+    "IR180 COM1",
+    "PIR",
+    "NÄRVARODETEKTOR",
+    "INBILAT",
+    "INBILNING",
+    "INFRÄST",
+    "URFRÄST",
+    "FRÄST",
+    "FRÄSA",
+    "FRÄSA IN",
+    "FRÄSNING"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1300701, typ 29944, IR180 COM1 WE. Arbetskod 206538100, 0,14 tim. Arbetskod 208502100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "APPARATDOSA ENKEL- OCH DUBBELGIPS",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206538100",
+      "tsk_work_description": "DOSA 80 MM INBILAD BETONG M",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "1422242",
+      "tsk_material_name": "A-DOSA 13/26 U. TILLBEHÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 57.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "NÄRVARODETEKTOR IR 180 INBILAD I VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1300701",
+      "tsk_material_name": "NÄRVARODETEKTOR IR 180",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3990.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

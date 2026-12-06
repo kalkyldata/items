@@ -1,0 +1,36 @@
+{
+  "itm_name": "TVÅVÄGS VÄGGUTTAG I BEFINTLIG DOSA",
+  "itm_description": "INFÄLLT TVÅVÄGS TVÅPOLIGT VÄGGUTTAG 230 V MED JORD I BEFINTLIG DOSA. SCHNEIDER EXXACT.",
+  "itm_image": "",
+  "itm_keywords": [
+    "TVÅPOLIGA VÄGGUTTAG",
+    "TVÅPOLIGT VÄGGUTTAG I BEFINTLIG DOSA",
+    "SCHNEIDER",
+    "EXXACT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "E-nummer 1822486, typ WDE002186. Arbetskod 208502100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "TVÅVÄGS VÄGGUTTAG MED JORD",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208502100",
+      "tsk_work_description": "INFÄLLD APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1822486",
+      "tsk_material_name": "VÄGGUTTAG 2-VÄG EXXACT BASIC",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 559.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
