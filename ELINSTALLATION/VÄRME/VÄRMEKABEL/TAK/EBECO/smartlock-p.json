@@ -1,0 +1,32 @@
+{
+  "itm_name": "SMARTLOCK P FÖR ANSLUTNING AV VÄRMEKABEL",
+  "itm_description": "KALLKABEL TILL EN VÄRMEKABEL, 230 V. T-18 ELLER T-18 CT. INKLUSIVE ANSLUTNINGSKABEL 1,5 MM², 2,5 M. ÄNDAVSLUTNING INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8935077"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Tiden är anslutning med påmonterad tätningsenhet." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SMARTLOCK P FÖR ANSLUTNING AV VÄRMEKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207714100",
+      "tsk_work_description": "ANSLUTNING MED PÅMONTERAD TÄTNINGSENHET",
+      "tsk_construction_stage": "Inkoppling",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.08,
+      "tsk_material_number": "8935077",
+      "tsk_material_name": "SMARTLOCK P FÖR ANSLUTNING AV VÄRMEKABEL",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2160.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "itm_name": "FUKTGIVARE FÖR VÄRMEKABEL PÅ TAK",
+  "itm_description": "IP67. 20 MM. I HÄNGRÄNNANS LÄGSTA PUNKT, OVANPÅ VÄRMEKABELN. INKLUSIVE 15 M KABEL OCH FÄSTBAND. TILL EB-THERM 800.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8935075",
+    "TAKGIVARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Fästs med medföljande band runt värmekabeln, och transformatorn sitter i apparatskåpet." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FUKTGIVARE FÖR VÄRMEKABEL PÅ TAK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207719120",
+      "tsk_work_description": "GIVARKABEL",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.15,
+      "tsk_material_number": "8935075",
+      "tsk_material_name": "TAKGIVARE",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 7925.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

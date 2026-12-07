@@ -1,0 +1,49 @@
+{
+  "itm_name": "VÄRMEKABEL T-18 CT FÖR TAK",
+  "itm_description": "SJÄLVREGLERANDE, 18-36 W/M. YTTERHÖLJE 13,8 × 5,6 MM. PER METER. PAPP- OCH ASFALTSTAK. INKLUSIVE LIM, EN PATRON TILL CIRKA 50 M. AVSLUTNINGSSATS INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960482"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Lim ersätter snäppklämman. Grupp 712 är skriven för metallmantel och klammer." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "T-18 CT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207712140",
+      "tsk_work_description": "TAKRÄNNA ELLER STUPRÖR MED SNÄPPKLAMMA",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "8960482",
+      "tsk_material_name": "VÄRMEKABEL T-18 CT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 404.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LIMPATRON",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1647218",
+      "tsk_material_name": "LIMPATRON FÖR VÄRMEKABEL",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 728.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

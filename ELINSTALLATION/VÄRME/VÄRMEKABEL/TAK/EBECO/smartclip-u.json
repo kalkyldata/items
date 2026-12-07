@@ -1,0 +1,32 @@
+{
+  "itm_name": "SMARTCLIP U FÖR UTKAST",
+  "itm_description": "KLÄMMA FÖR VÄRMEKABEL I UTKAST ELLER TRATT. EN PER UTKAST. TILL T-18 OCH T-18 CT.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960976"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Förpackning om 2, åtgång 0,5. Fastsättningen ingår i läggningstiden." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SMARTCLIP U FÖR UTKAST",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960976",
+      "tsk_material_name": "SMARTCLIP U FÖR UTKAST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.5,
+      "tsk_material_user_price": 1090.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

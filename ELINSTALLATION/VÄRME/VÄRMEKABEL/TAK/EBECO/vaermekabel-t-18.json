@@ -1,0 +1,50 @@
+{
+  "itm_name": "VÄRMEKABEL T-18 FÖR TAK",
+  "itm_description": "SJÄLVREGLERANDE, 18-36 W/M. YTTERHÖLJE 11,8 × 5,7 MM. PER METER. HÄNGRÄNNA OCH STUPRÖR. INKLUSIVE EN SNÄPPKLÄMMA C/C 1 M. AVSLUTNINGSSATS INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960480",
+    "SMARTCLIP"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Fastsättningen ingår i tiden. Grupp 712 är skriven för metallmantel." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "T-18",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207712140",
+      "tsk_work_description": "TAKRÄNNA ELLER STUPRÖR MED SNÄPPKLAMMA",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "8960480",
+      "tsk_material_name": "VÄRMEKABEL T-18",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 327.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SNÄPPKLÄMMA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960974",
+      "tsk_material_name": "SMARTCLIP H",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.04,
+      "tsk_material_user_price": 1090.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

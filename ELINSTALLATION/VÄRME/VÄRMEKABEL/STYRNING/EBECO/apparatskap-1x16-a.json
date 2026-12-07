@@ -1,0 +1,83 @@
+{
+  "itm_name": "APPARATSKÅP FÖR VÄRMEKABEL 1X16 A",
+  "itm_description": "FÄRDIGT SKÅP MED EB-THERM 800. TN-S. 340 × 460 × 160 MM. IP65. FÖR TAK ELLER MARK. TEMPERATURGIVARE 3 M FÖLJER MED. INKLUSIVE PLASTFICKA FÖR GRUPPFÖRTECKNING OCH MÄRKTEJP.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8935079"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Tiden är gruppcentral med kabelinstallation räknat på utgående säkringar, och anslå gruppförteckning ingår." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "APPARATSKÅP FÖR VÄRMEKABEL 1X16 A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209512101",
+      "tsk_work_description": "GRUPPCENTR -3SÄKRAPP KAB INST",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.93,
+      "tsk_material_number": "8935079",
+      "tsk_material_name": "APPARATSKÅP FÖR VÄRMEKABEL 1X16 A",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 14550.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534904",
+      "tsk_material_name": "MONTERINGSSKRUV 5,0X45",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 744.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MÄRKTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595200",
+      "tsk_work_description": "TILLVERKA MÄRKSKYLT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "2973464",
+      "tsk_material_name": "TEJP TZ 231 12 MM SVART/VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1185.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "GRUPPFÖRTECKNING",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2281727",
+      "tsk_material_name": "PLASTFICKA A5 GRUPPFÖRTECKNING",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.1,
+      "tsk_material_user_price": 1205.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
