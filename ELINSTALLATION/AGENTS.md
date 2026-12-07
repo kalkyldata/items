@@ -14,6 +14,7 @@ Det här är katalogen `ELINSTALLATION` i https://github.com/kalkyldata/items. F
 | `.cursor/rules/kalkyldata-begrepp.mdc` | Alltid, i Cursor. Begrepp, nivåer och hur tid och material räknas. |
 | `.cursor/rules/kalkylartikel-json.mdc` | När en `*.json`-fil är öppen i Cursor. Fält, filnamn, uppslag och kommentarer. |
 | `.cursor/rules/check-json-innan-push.mdc` | Alltid. Kör `python check_json.py --items-root ELINSTALLATION` från rotmappen `items` innan push, och påminn om det. |
+| `.cursor/rules/produktbilder.mdc` | När nya kalkylartiklar skapas eller produktbilder saknas. Hämta, stämpla och lägg upp bilder för E-nummer. |
 
 Reglerna upprepar bara det som behövs för att skriva en korrekt fil. Docs-sajten är källan om något i reglerna och sajten säger olika saker. Uppdatera då regeln så att den följer sajten.
 
