@@ -1,0 +1,120 @@
+{
+  "itm_name": "TRÅDSTEGE 300 MM I TAK UTOMHUS",
+  "itm_description": "VARMFÖRZINKAD TRÅDSTEGE 300 MM, PENDLAD I BETONGTAK. PER METER. INKLUSIVE BÄROK, TAKPENDEL C/C 2 M, EN MONTERINGSSKRUV, SKARVBESLAG OCH TVÅ BETONGSKRUVAR PER PENDEL.",
+  "itm_image": "",
+  "itm_keywords": [
+    "MP",
+    "724Z4",
+    "C4"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Längd 2,5 m, åtgång 0,4. Skarvning ingår i tiden. Två skarvbeslag per skarv."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "TRÅDSTEGE 300 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012530101",
+      "tsk_work_description": "TRÅDSTEGE UPPLÄGGA 220-320",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.08,
+      "tsk_material_number": "1116434",
+      "tsk_material_name": "TRÅDSTEGE 300 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.4,
+      "tsk_material_user_price": 1050.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BÄROK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1116667",
+      "tsk_material_name": "BÄROK MP-757 Z",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 299.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TAKPENDEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012530210",
+      "tsk_work_description": "TAKKONS 320-422MM BET TEG TRÄ",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.37,
+      "tsk_material_number": "1115712",
+      "tsk_material_name": "TAKPENDEL MP-961 1 M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 570.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1115680",
+      "tsk_material_name": "MONTERINGSSKRUV M8X16 FZV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 788.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKARV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.4,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1116514",
+      "tsk_material_name": "SKARVBESLAG MP-730 Z4",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 2.0,
+      "tsk_material_user_price": 107.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556621",
+      "tsk_material_name": "BETONGSKRUV 7,5X50",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 3540.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

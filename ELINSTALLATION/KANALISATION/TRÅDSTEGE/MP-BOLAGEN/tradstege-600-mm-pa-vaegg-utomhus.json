@@ -1,0 +1,103 @@
+{
+  "itm_name": "TRÅDSTEGE 600 MM PÅ VÄGG UTOMHUS",
+  "itm_description": "VARMFÖRZINKAD TRÅDSTEGE 600 MM PÅ BETONGVÄGG. PER METER. INKLUSIVE VÄGGKONSOL C/C 2 M, KONSOLCLIPS OCH SKARVBESLAG.",
+  "itm_image": "",
+  "itm_keywords": [
+    "MP",
+    "727Z4",
+    "C4"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Längd 2,5 m, åtgång 0,4. Skarvning ingår i tiden. Två skarvbeslag per skarv."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "TRÅDSTEGE 600 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012530104",
+      "tsk_work_description": "TRÅDSTEGE UPPLÄGGA 622",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.11,
+      "tsk_material_number": "1116461",
+      "tsk_material_name": "TRÅDSTEGE 600 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.4,
+      "tsk_material_user_price": 1825.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VÄGGKONSOL 600 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012530220",
+      "tsk_work_description": "VÄGGKONS BET TEG TRÄ",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.18,
+      "tsk_material_number": "1116584",
+      "tsk_material_name": "VÄGGKONSOL MP-762 Z",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 678.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KONSOLCLIPS",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1116583",
+      "tsk_material_name": "KONSOLCLIPS MP-733",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.1,
+      "tsk_material_user_price": 265.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKARV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.4,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1116514",
+      "tsk_material_name": "SKARVBESLAG MP-730 Z4",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 2.0,
+      "tsk_material_user_price": 107.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556621",
+      "tsk_material_name": "BETONGSKRUV 7,5X50",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 3540.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

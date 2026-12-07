@@ -1,0 +1,85 @@
+{
+  "itm_name": "KABELRÄNNA 400 MM PÅ VÄGG",
+  "itm_description": "FÖRZINKAD KABELRÄNNA 400 MM, KANTHÖJD 60 MM, PÅ BETONGVÄGG. PER METER. INKLUSIVE KONSOL C/C 2 M, BÄROK/SKARV OCH EN BETONGSKRUV PER KONSOL.",
+  "itm_image": "",
+  "itm_keywords": [
+    "WIBE",
+    "723975"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Längd 2 m, åtgång 0,5. Bärok/skarv trycks i."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KABELRÄNNA 400 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012540102",
+      "tsk_work_description": "KABELRÄNNA ÖVER 200-400 UPPLÄGGA",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.11,
+      "tsk_material_number": "1126212",
+      "tsk_material_name": "KABELRÄNNA W1/60-400 2 M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.5,
+      "tsk_material_user_price": 1660.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KONSOL 400 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012522100",
+      "tsk_work_description": "VÄGGKONSOL BETONG",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.18,
+      "tsk_material_number": "1126282",
+      "tsk_material_name": "KONSOL W1860-400",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2155.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BÄROK/SKARV 400 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1126350",
+      "tsk_material_name": "BÄROK/SKARV W7/60-400",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.5,
+      "tsk_material_user_price": 520.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556621",
+      "tsk_material_name": "BETONGSKRUV 7,5X50",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 3540.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
