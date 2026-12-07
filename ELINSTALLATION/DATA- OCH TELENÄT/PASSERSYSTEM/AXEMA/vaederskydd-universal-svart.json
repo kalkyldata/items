@@ -1,0 +1,32 @@
+{
+  "itm_name": "VÄDERSKYDD UNIVERSAL SVART",
+  "itm_description": "VÄDERSKYDD TILL KORTLÄSARE. MONTERAS TILLSAMMANS MED LÄSAREN.",
+  "itm_image": "",
+  "itm_keywords": [
+    "AXEMA",
+    "2-3824"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Ingen egen tid. Monteras med läsaren." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "VÄDERSKYDD",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "5872309",
+      "tsk_material_name": "VÄDERSKYDD UNIVERSAL SVART",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1185.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

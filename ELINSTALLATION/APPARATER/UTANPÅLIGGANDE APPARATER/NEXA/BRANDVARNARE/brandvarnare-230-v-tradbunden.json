@@ -1,0 +1,47 @@
+{
+  "itm_name": "BRANDVARNARE 230 V TRÅDBUNDEN",
+  "itm_description": "OPTISK BRANDVARNARE 230 V MED RESERVBATTERI 10 ÅR. PÅ TAK ELLER VÄGG. INKLUSIVE FÄSTPLATTA OCH TVÅ SKRUVAR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "NEXA",
+    "GNSP-2236"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "BRANDVARNARE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020604100",
+      "tsk_work_description": "RÖK/VÄRME/FLAMDETEKTOR",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.19,
+      "tsk_material_number": "6302786",
+      "tsk_material_name": "BRANDVARNARE GNSP-2236/10Y",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 549.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

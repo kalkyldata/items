@@ -1,0 +1,32 @@
+{
+  "itm_name": "BLYACKUMULATOR 12 V 7,2 AH",
+  "itm_description": "BLYACKUMULATOR 12 V 7,2 AH, 10 ÅR. MONTERAS I STRÖMFÖRSÖRJNINGEN.",
+  "itm_image": "",
+  "itm_keywords": [
+    "AXEMA",
+    "1-9405-5"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "E-numret saknas i prislistan." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BATTERI",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020512360",
+      "tsk_work_description": "BATTERI TOM 5 KG",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.04,
+      "tsk_material_number": "",
+      "tsk_material_name": "BLYACKUMULATOR 12 V 7,2 AH",
+      "tsk_material_type": "Övrigt material",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 650.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

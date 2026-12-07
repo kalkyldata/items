@@ -1,0 +1,32 @@
+{
+  "itm_name": "SWITCHKIT AX-POWER PLUS",
+  "itm_description": "UTBYGGNAD MED 4 POE-PORTAR TILL AX-POWER 4 PLUS. MONTERAS I AGGREGATET.",
+  "itm_image": "",
+  "itm_keywords": [
+    "AXEMA",
+    "2-3760"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    { "text": "Ingen egen tid. Sitter i aggregatet." }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SWITCHKIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "5171724",
+      "tsk_material_name": "POE-SWITCH KIT AX-POWER PLUS",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3850.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
