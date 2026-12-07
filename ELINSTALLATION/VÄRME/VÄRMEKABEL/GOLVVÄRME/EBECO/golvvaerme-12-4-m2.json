@@ -1,0 +1,68 @@
+{
+  "itm_name": "GOLVVÄRME 12,4 M²",
+  "itm_description": "CABLEFLEX 11 W/M, 110 W/M², C/C 10 CM. 124 M, 1380 W. I AVJÄMNING ELLER BETONG. INKLUSIVE 14 LIMSTAVAR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960126"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Termostat och givarslang ingår inte."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "GOLVVÄRMEKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207718101",
+      "tsk_work_description": "GOLVVÄRMEKABEL OAVSETT UNDERLAG",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 124.0,
+      "tsk_work_task_duration": 0.06,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "CABLEFLEX 11",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960126",
+      "tsk_material_name": "CABLEFLEX 11 124 M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 8575.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LIMSTAV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 14.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1693993",
+      "tsk_material_name": "LIMSTAV 12X200 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 1510.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
