@@ -1,0 +1,120 @@
+{
+  "itm_name": "FORDONSLADDARE ZAPTEC PRO DUBBEL RYGG MOT RYGG PÅ NY STOLPE",
+  "itm_description": "FORDONSLADDARE ZAPTEC PRO MED MID-MÄTARE, TVÅ STYCKEN RYGG MOT RYGG PÅ NY STOLPE. INKLUSIVE TVÅ POLEPLATE 225 Z, TVÅ BAKPLATTOR, LADDSTOLPE Ø60 OCH PREFAB FUNDAMENT. TYP 2-UTTAG, UPP TILL 22 KW.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELBIL",
+    "LADDPUNKT",
+    "2700888"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Listan saknar laddbox, så första boxen och stolpen tidssätts som bilvärmarcentral på stolpe 209536100, 0,88 tim för kabel till och med 6 mm², den högre raden eftersom den omfattar att montera stolpen, andra boxen som 209536120, 0,65 tim eftersom stolpen redan står, och fundamentet har egen tid 0,40 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FUNDAMENT LADDSTOLPE",
+      "tsk_work_type": "Övrig tid",
+      "tsk_work_code": "",
+      "tsk_work_description": "SÄTTA PREFAB FUNDAMENT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.4,
+      "tsk_material_number": "2452227",
+      "tsk_material_name": "UNIV FUNDAMENT LADDSTOLPAR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 4760.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LADDSTOLPE Ø60",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2700862",
+      "tsk_material_name": "LADDSTOLPE Ø60 MATTSVART",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1410.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "POLEPLATE 225 Z",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2700251",
+      "tsk_material_name": "LADDBOXHÅLLARE POLEPLATE 225 Z",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 2.0,
+      "tsk_material_user_price": 1665.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BAKPLATTA ZAPTEC PRO",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2700698",
+      "tsk_material_name": "BAKPLATTA ZAPTEC PRO",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 2.0,
+      "tsk_material_user_price": 1380.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ZAPTEC PRO PÅ STOLPE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209536100",
+      "tsk_work_description": "BILVÄRMARCENTRAL PÅ STOLPE 2 UTTAG T O M 6 KVMM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.88,
+      "tsk_material_number": "2700888",
+      "tsk_material_name": "LADDBOX ZAPTEC PRO MID",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 15665.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ZAPTEC PRO PÅ STOLPE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209536120",
+      "tsk_work_description": "BILVÄRMARCENTRAL PÅ STOLPE 2 UTTAG T O M 6 KVMM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.65,
+      "tsk_material_number": "2700888",
+      "tsk_material_name": "LADDBOX ZAPTEC PRO MID",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 15665.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

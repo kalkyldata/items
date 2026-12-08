@@ -1,0 +1,52 @@
+{
+  "itm_name": "FORDONSLADDARE ZAPTEC PRO PÅ VÄGG",
+  "itm_description": "FORDONSLADDARE ZAPTEC PRO MED MID-MÄTARE. PÅ VÄGG INKLUSIVE BAKPLATTA. TYP 2-UTTAG, UPP TILL 22 KW.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELBIL",
+    "LADDPUNKT",
+    "2700888"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Listan saknar laddbox, så tiden är bilvärmarcentral på underlag 209535110, 0,69 tim, och bakplattan räknas som väggfästet som ingår."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BAKPLATTA ZAPTEC PRO",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2700698",
+      "tsk_material_name": "BAKPLATTA ZAPTEC PRO",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1380.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ZAPTEC PRO PÅ VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209535110",
+      "tsk_work_description": "BILVÄRMARCENTRAL 2 UTTAG 4-6 KVMM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.69,
+      "tsk_material_number": "2700888",
+      "tsk_material_name": "LADDBOX ZAPTEC PRO MID",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 15665.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
