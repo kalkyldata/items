@@ -4,11 +4,15 @@
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
-    "8960411"
+    "8960411",
+    "ÄNDAVSLUT",
+    "KRYMP"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Tiden är ändavslutning på plats." }
+    {
+      "text": "Tiden är ändavslutning på plats."
+    }
   ],
   "itm_tasks": [
     {

@@ -4,11 +4,14 @@
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
-    "8583030"
+    "8583030",
+    "GOLVGIVARE"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Kallkabelns anslutning ingår i tiden, golvgivaren följer med." }
+    {
+      "text": "Kallkabelns anslutning ingår i tiden, golvgivaren följer med."
+    }
   ],
   "itm_tasks": [
     {

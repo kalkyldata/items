@@ -1,0 +1,36 @@
+{
+  "itm_name": "KOMPLETTERINGSSATS FÖR VÄRMEKABEL F-10",
+  "itm_description": "INVÄNDIG FÖRLÄGGNING. FÖRSKRUVNING R15/R20, OVAL PACKNING OCH GENOMFÖRINGSRÖR. DRICKSVATTENGODKÄND.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960410",
+    "FROSTSKYDD",
+    "VATTENRÖR"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tidslistan har ingen tid för rörgenomföringen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KOMPLETTERINGSSATS FÖR VÄRMEKABEL F-10",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960410",
+      "tsk_material_name": "KOMPLETTERINGSSATS F-10",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 531.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

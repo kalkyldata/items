@@ -1,15 +1,18 @@
 {
   "itm_name": "FUKTGIVARE FÖR VÄRMEKABEL PÅ TAK",
-  "itm_description": "IP67. 20 MM. I HÄNGRÄNNANS LÄGSTA PUNKT, OVANPÅ VÄRMEKABELN. INKLUSIVE 15 M KABEL OCH FÄSTBAND. TILL EB-THERM 800.",
+  "itm_description": "IP67. 20 MM. I HÄNGRÄNNANS LÄGSTA PUNKT, OVANPÅ VÄRMEKABELN. INKLUSIVE 15 M KABEL, FÄSTBAND OCH TRANSFORMATOR 24 VDC. TILL EB-THERM 800.",
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
     "8935075",
-    "TAKGIVARE"
+    "TAKGIVARE",
+    "FUKTSENSOR"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Fästs med medföljande band runt värmekabeln, och transformatorn sitter i apparatskåpet." }
+    {
+      "text": "Fästs med medföljande band runt värmekabeln."
+    }
   ],
   "itm_tasks": [
     {
@@ -26,6 +29,23 @@
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
       "tsk_material_user_price": 7925.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TRANSFORMATOR 24 VDC",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "5218660",
+      "tsk_material_name": "TRANSFORMATOR 24 VDC",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 796.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }

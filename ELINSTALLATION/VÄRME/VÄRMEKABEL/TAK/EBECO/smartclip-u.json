@@ -4,11 +4,14 @@
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
-    "8960976"
+    "8960976",
+    "TAKVÄRME"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Förpackning om 2, åtgång 0,5. Fastsättningen ingår i läggningstiden." }
+    {
+      "text": "Förpackning om 2, åtgång 0,5. Fastsättningen ingår i läggningstiden."
+    }
   ],
   "itm_tasks": [
     {

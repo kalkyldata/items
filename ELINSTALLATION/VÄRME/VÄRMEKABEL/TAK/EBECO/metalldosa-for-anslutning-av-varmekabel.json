@@ -5,11 +5,14 @@
   "itm_keywords": [
     "EBECO",
     "GARO",
-    "JBL 4"
+    "JBL 4",
+    "WAGO"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Dosan säljs utan kopplingsplint." }
+    {
+      "text": "Dosan säljs utan kopplingsplint."
+    }
   ],
   "itm_tasks": [
     {

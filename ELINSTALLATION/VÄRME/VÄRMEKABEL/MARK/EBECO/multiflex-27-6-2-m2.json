@@ -1,0 +1,53 @@
+{
+  "itm_name": "VÄRMEKABEL MULTIFLEX 27, 6,2 M²",
+  "itm_description": "27 W/M. DIAMETER 7 MM. 68 M, 1850 W. C/C 9,1 CM VID 300 W/M². I SANDBÄDD UNDER ASFALT ELLER STEN. INKLUSIVE 5 M ANSLUTNINGSKABEL 1,5 MM².",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960766",
+    "SNÖSMÄLTNING",
+    "UPPFART"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Ytan är räknad vid 300 W/m². Tiden är förläggning i sand, grupp 712 är skriven för metallmantel, och styrning ingår inte."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FÖRLÄGGNING I SAND",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207712120",
+      "tsk_work_description": "VÄRMEKABEL MED METALLMANTEL I SAND ELLER LECA",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 68.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VÄRMEKABEL MULTIFLEX 27, 6,2 M²",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960766",
+      "tsk_material_name": "MULTIFLEX 27 6,2 M²",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6150.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

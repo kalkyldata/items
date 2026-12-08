@@ -4,11 +4,15 @@
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
-    "8960962"
+    "8960962",
+    "TAKVÄRME",
+    "HÄNGRÄNNA"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Raden gäller lös wire, inte kabel med ingjuten wire." }
+    {
+      "text": "Raden gäller lös wire, inte kabel med ingjuten wire."
+    }
   ],
   "itm_tasks": [
     {

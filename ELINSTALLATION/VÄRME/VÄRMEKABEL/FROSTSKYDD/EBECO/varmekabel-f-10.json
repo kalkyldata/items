@@ -1,0 +1,87 @@
+{
+  "itm_name": "VÄRMEKABEL F-10 FÖR RÖR",
+  "itm_description": "SJÄLVREGLERANDE, 10 W/M PÅ METALLRÖR OCH 20 W/M I VATTEN. YTTERHÖLJE 7,7 × 5,1 MM. DRICKSVATTENGODKÄND. PER METER. UTVÄNDIGT PÅ VATTEN- OCH AVLOPPSRÖR. INKLUSIVE ALUMINIUMTEJP LÄNGS KABELN, EN RULLE TILL 50 M, OCH VARNINGSTEJP, ETT VARV VAR TREDJE METER. AVSLUTNINGSSATS INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960460",
+    "FROSTSKYDD",
+    "RÖRVÄRME"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Fastsättningen ingår i tiden. Varningstejpen är ett varv var tredje meter på 32 mm rör med 20 mm isolering, och tiden är märkning med märkband. Grupp 712 är skriven för metallmantel."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "VÄRMEKABEL F-10 FÖR RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207712170",
+      "tsk_work_description": "VÄRMEKABEL MED METALLMANTEL PÅ RÖR T.O.M. 400 MM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.04,
+      "tsk_material_number": "8960460",
+      "tsk_material_name": "VÄRMEKABEL F-10",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 114.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ALUMINIUMTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960970",
+      "tsk_material_name": "ALUMINIUMTEJP 50 MM X 50 M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 1180.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VARNINGSTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2010526120",
+      "tsk_work_description": "MÄRKA KABEL MED MÄRKBAND",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.33,
+      "tsk_work_task_duration": 0.01,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VARNINGSTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960964",
+      "tsk_material_name": "VARNINGSTEJP 100 MM X 33 M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.002,
+      "tsk_material_user_price": 932.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

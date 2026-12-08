@@ -1,0 +1,36 @@
+{
+  "itm_name": "Y-KOPPLING FÖR VÄRMEKABEL F-10 Ø 32 MM",
+  "itm_description": "PEM-RÖR. M32. TRYCKNIPPEL OCH OVAL PACKNING INGÅR. INVÄNDIG FÖRLÄGGNING. DRICKSVATTENGODKÄND.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EBECO",
+    "8960421",
+    "FROSTSKYDD",
+    "VATTENRÖR"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tidslistan har ingen tid för rörgenomföringen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "Y-KOPPLING FÖR VÄRMEKABEL F-10 Ø 32 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "8960421",
+      "tsk_material_name": "Y-KOPPLING Ø 32 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2545.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

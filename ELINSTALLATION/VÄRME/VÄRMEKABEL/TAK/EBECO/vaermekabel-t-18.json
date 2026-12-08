@@ -5,11 +5,15 @@
   "itm_keywords": [
     "EBECO",
     "8960480",
-    "SMARTCLIP"
+    "SMARTCLIP",
+    "TAKRÄNNA",
+    "SNÖSMÄLTNING"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Fastsättningen ingår i tiden. Grupp 712 är skriven för metallmantel." }
+    {
+      "text": "Fastsättningen ingår i tiden. Grupp 712 är skriven för metallmantel."
+    }
   ],
   "itm_tasks": [
     {

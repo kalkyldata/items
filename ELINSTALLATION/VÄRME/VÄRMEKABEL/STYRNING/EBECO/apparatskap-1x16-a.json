@@ -1,14 +1,18 @@
 {
   "itm_name": "APPARATSKÅP FÖR VÄRMEKABEL 1X16 A",
-  "itm_description": "FÄRDIGT SKÅP MED EB-THERM 800. TN-S. 340 × 460 × 160 MM. IP65. FÖR TAK ELLER MARK. TEMPERATURGIVARE 3 M FÖLJER MED. INKLUSIVE PLASTFICKA FÖR GRUPPFÖRTECKNING OCH MÄRKTEJP.",
+  "itm_description": "FÄRDIGT SKÅP MED EB-THERM 800. TN-S. 340 × 460 × 160 MM. IP65. FÖR TAK ELLER MARK. TEMPERATURGIVARE 3 M FÖLJER MED. INKLUSIVE PLASTFICKA FÖR GRUPPFÖRTECKNING, MÄRKTEJP OCH SKYLT FÖR VÄRMEKABELANLÄGGNING.",
   "itm_image": "",
   "itm_keywords": [
     "EBECO",
-    "8935079"
+    "8935079",
+    "STYRSKÅP",
+    "SNÖSMÄLTNING"
   ],
   "itm_quantity": 1,
   "itm_comments": [
-    { "text": "Tiden är gruppcentral med kabelinstallation räknat på utgående säkringar, och anslå gruppförteckning ingår." }
+    {
+      "text": "Tiden är gruppcentral med kabelinstallation räknat på utgående säkringar, och anslå gruppförteckning ingår."
+    }
   ],
   "itm_tasks": [
     {
@@ -76,6 +80,40 @@
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 0.1,
       "tsk_material_user_price": 1205.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKYLT FÖR VÄRMEKABELANLÄGGNING",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595110",
+      "tsk_work_description": "MÄRKSKYLT UPP TILL 21 X 30 CM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.10,
+      "tsk_material_number": "8960963",
+      "tsk_material_name": "SKYLT FÖR VÄRMEKABELANLÄGGNING",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 81.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKYLTKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1545003",
+      "tsk_material_name": "SKYLTKRUV 2,9X9,5",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1.5,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }
