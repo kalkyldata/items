@@ -16,7 +16,7 @@ När nya artiklar har tillkommit:
 3. Finns numret inte hos grossist är det oftast utgånget. Byt till det aktuella E-numret i receptet. Hitta inte på nummer. `0347020` blev `0347022` (RQ-PURE 4 SVART R100) och `0347070` blev `0347072`. Mängden per meter lämnas som hos syskonraden som redan har ett R100-nummer.
 4. Hämta en jpeg utan inloggning. Först Rexel: `https://apim-rxlse-prod-int-01.azure-api.net/pimv2/article/media/{nummer}/EXTRA_LARGE`. Svarar den 400, ta huvudbilden på Ahlsells öppna produktsida. Sökadressen är `https://www.ahlsell.se/search/?parameters.SearchPhrase={nummer}`. Bilden ligger under `/external-assets/JPEGlarge800_800/`. E-nummerbanken används inte.
 5. Spara som `sv-enr-{nummer}.jpg`. Filen ska börja med JPEG-huvudet `FF D8 FF`.
-6. Stämpla innan uppladdning med `skapa_bilder.py` på skrivbordet: `C:\Users\emiapp11\OneDrive - Bravida\Skrivbordet\skapa_bilder.py`. Originalen rörs inte. Utmappen får inte ligga i källmappen. Planen är en semikolonseparerad csv med kolumnerna `status`, `mapp`, `filnamn`, `nytt_namn_forslag` och status `OK`. Standard: text `kalkyldata.se`, nedre höger, bredd 0.25, opacitet 0.5, en extra liten stämpel. Metadata rensas.
+6. Stämpla innan uppladdning med `skapa_bilder.py`. Skriptet ligger utanför repot. Originalen rörs inte. Utmappen får inte ligga i källmappen. Planen är en semikolonseparerad csv med kolumnerna `status`, `mapp`, `filnamn`, `nytt_namn_forslag` och status `OK`. Standard: text `kalkyldata.se`, nedre höger, bredd 0.25, opacitet 0.5, en extra liten stämpel. Metadata rensas.
 7. Ladda upp de stämplade filerna till prefixet `products`. Byt inte namn. Bilderna committas inte. Arbeta i `private-data/`, den är gitignorerad.
 
 ```

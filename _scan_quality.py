@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-root = Path(r"C:\Users\emiapp11\OneDrive - Bravida\Documents\GitHub\items\items\ELINSTALLATION")
+root = Path(__file__).resolve().parent / "ELINSTALLATION"
 bad = []
 quotes = []
 for p in root.rglob("*.json"):
