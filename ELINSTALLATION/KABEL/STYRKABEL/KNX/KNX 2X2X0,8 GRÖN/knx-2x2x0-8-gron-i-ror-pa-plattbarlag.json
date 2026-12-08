@@ -1,0 +1,81 @@
+{
+  "itm_name": "KNX 2X2X0,8 GRÖN I RÖR PÅ PLATTBÄRLAG",
+  "itm_description": "KNX 2X2X0,8 GRÖN I RÖR PÅ PLATTBÄRLAG, FILIGRANBJÄLKLAG ELLER PLANBJÄLKLAG INKLUSIVE VP-RÖR OCH BUNTBAND. HALOGENFRI.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EIB",
+    "J-H(ST)H"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Kanalisation i platta/mark",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1040.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VP-RÖR 16 HALOGENFRITT PÅ PLATTBÄRLAG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206501102",
+      "tsk_work_description": "VP-RÖR 16-20 PÅ PLANBJÄLKLAG",
+      "tsk_construction_stage": "Kanalisation i platta/mark",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "1416752",
+      "tsk_material_name": "VP-RÖR 16MM 750N HF, 3M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 69.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKARVMUFF 16",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Kanalisation i platta/mark",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1400652",
+      "tsk_material_name": "SKARVMUFF 16MM LSZH",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.3,
+      "tsk_material_user_price": 6.6,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KNX 2X2X0,8 GRÖN I RÖR PÅ PLATTBÄRLAG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536100",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 0",
+      "tsk_construction_stage": "Kabelförläggning i platta/mark",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "4959136",
+      "tsk_material_name": "KNX J-H(ST)H 2X2X0,8 GRÖN",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 63.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

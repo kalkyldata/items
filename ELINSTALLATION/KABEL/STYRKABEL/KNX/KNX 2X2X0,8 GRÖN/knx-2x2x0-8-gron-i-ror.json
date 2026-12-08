@@ -1,0 +1,30 @@
+{
+  "itm_name": "KNX 2X2X0,8 GRÖN I RÖR",
+  "itm_description": "KNX 2X2X0,8 GRÖN I BEFINTLIGT RÖR. HALOGENFRI.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EIB",
+    "J-H(ST)H"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "KNX 2X2X0,8 GRÖN I RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536100",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 0",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "4959136",
+      "tsk_material_name": "KNX J-H(ST)H 2X2X0,8 GRÖN",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 63.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

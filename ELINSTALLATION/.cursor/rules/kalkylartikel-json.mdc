@@ -14,6 +14,8 @@ Vid `SV-ATL`: fyll `tsk_work_code` när en kod finns, och sätt `tsk_work_task_d
 
 Vid `SV-ENR`: fyll `tsk_material_number` när ett E-nummer finns. `tsk_material_amount` är åtgång per utförd uppgift, i samma enhet som priset. Ett styck ur ett 100-pack är `0.01`. Saknas nummer, använd `Övrigt material` och ange namn och pris. `tsk_material_user_price` är reservpris och får inte vara 0. Saknas listpris, sätt ett rimligt pris från en liknande artikel eller ett aktuellt butikspris.
 
+Tillverkare i prislistan behöver inte vara ifylld. Välj det E-nummer som finns hos så många grossister som möjligt.
+
 Sätt `tsk_construction_stage` och `tsk_resource_type` så raden kan grupperas. Återanvänd värden från artiklar i samma mapp.
 
 Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Skriv bara det som inte framgår av artikeln, till exempel i beskrivningen eller uppgifterna, eller det som behöver ett förtydligande. En mening. Ange inte reservpris för material med E-nummer, `SV-ENR`. `tsk_comments` visas inte; lägg inte förklaringar där.

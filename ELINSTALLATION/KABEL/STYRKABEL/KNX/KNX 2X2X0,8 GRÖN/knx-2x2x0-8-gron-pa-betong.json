@@ -1,0 +1,64 @@
+{
+  "itm_name": "KNX 2X2X0,8 GRÖN PÅ BETONG",
+  "itm_description": "KNX 2x2x0,8 grön på betong, elementbetong, tegel, lättbetong eller stål tom 5 mm inklusive klammer. Halogenfri.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EIB",
+    "J-H(ST)H"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUVCLIPS 7-10 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1504306",
+      "tsk_material_name": "SKRUVCLIPS 7-10 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 460.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG VID FÖRLÄGGNING MED SKRUVKLAMMER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536202",
+      "tsk_work_description": "TILL",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KNX 2X2X0,8 GRÖN PÅ BETONG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536112",
+      "tsk_work_description": "KABEL TOM 10MM SPEC 2",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "4959136",
+      "tsk_material_name": "KNX J-H(ST)H 2X2X0,8 GRÖN",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 63.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
