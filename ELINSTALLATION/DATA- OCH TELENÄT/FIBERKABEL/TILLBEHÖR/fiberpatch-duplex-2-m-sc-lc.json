@@ -1,0 +1,33 @@
+{
+  "itm_name": "FIBERPATCH DUPLEX 2 M SC-LC",
+  "itm_description": "DUBBEL FIBERPATCH 2 M, ETT FIBERPAR, SC/UPC TILL LC/UPC, SINGELMODE OS2. SLADDEN KOPPLAS I BÅDA ÄNDAR, FRÅN PANELEN TILL SWITCHEN.",
+  "itm_image": "",
+  "itm_keywords": [
+    "48663509-000-00"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tidslistan har ingen fiberpatch, så inkopplingen tar datanätets patchtid 0,12 tim för båda ändar, och en sladd är ett fiberpar."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FIBERPATCH DUPLEX 2 M",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020757120",
+      "tsk_work_description": "MONT AV PATCHKABEL",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "5073589",
+      "tsk_material_name": "KABLAGE 2SM SC/UPC-LC/UPC 2M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 161.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "itm_name": "FIBERKABEL 8 SINGELMODE PÅ BETONG",
+  "itm_description": "8 SINGELMODEFIBRER (4 FIBERPAR) I LÖST RÖR MED GEL, SCHNEIDER ACTASSI OS2. KABELN FÄSTS MED SKRUVKLAMMER, PLUGG OCH SKRUV PÅ BETONGVÄGG, FEM FÄSTEN PER METER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "VDICD52508L",
+    "HALOGENFRI",
+    "PÅ VÄGG"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "På vägg saknas tid för kabel t.o.m. 7 mm, så kabeln tar t.o.m. 10 mm 0,10 tim plus skruvklammer 0,03 tim per meter, utan optotillägg, och gelén hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUVKLAMMER 5-7 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1504006",
+      "tsk_material_name": "KLAMMER TK 5-7 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 431.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "PLUGG 5,5X25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1507226",
+      "tsk_material_name": "PLUGG GUL 5,5X25",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 108.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELEKTRIKERSKRUV 4,2X25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1547214",
+      "tsk_material_name": "MONT SKRUV TEL-C5M 4,2X25",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 705.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG VID FÖRLÄGGNING MED SKRUVKLAMMER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536202",
+      "tsk_work_description": "TILLÄGG SKRUVKLAMMER",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "FIBERKABEL 8 SINGELMODE PÅ BETONG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536112",
+      "tsk_work_description": "KABEL TOM 10MM SPEC 2",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "4978257",
+      "tsk_material_name": "ACTASSI OS2 8X9/125 LÖST RÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 73.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "itm_name": "PATCHKABEL 2 m KAT6A INKL PATCHNING",
   "itm_description": "PATCHKABEL RJ45-RJ45 2 m KAT6A INKLUSIVE PATCHNING I PANEL .",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/patchkabel.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "DATASTATIV OCH DATASKÅP",
     "TILLBEHÖR DATASTATIV OCH DATASKÅP",
@@ -18,7 +18,7 @@
       "tsk_construction_stage": "Montage apparater",
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
-      "tsk_work_task_duration": 0.07,
+      "tsk_work_task_duration": 0.12,
       "tsk_material_number": "5152203",
       "tsk_material_name": "PATCHKABEL KAT 6A S/FTP 4P 2M",
       "tsk_material_type": "SV-ENR",

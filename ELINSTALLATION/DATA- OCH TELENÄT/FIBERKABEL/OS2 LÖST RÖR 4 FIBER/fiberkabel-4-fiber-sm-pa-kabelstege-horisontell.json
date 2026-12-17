@@ -1,0 +1,85 @@
+{
+  "itm_name": "FIBERKABEL 4 SINGELMODE PÅ KABELSTEGE HORISONTELL",
+  "itm_description": "4 SINGELMODEFIBRER (2 FIBERPAR) I LÖST RÖR MED GEL, SCHNEIDER ACTASSI OS2. KABELN NAJAS PÅ HORISONTELL KABELSTEGE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "VDICD52504L",
+    "HALOGENFRI"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "På horisontell stege är tiden 0,03 tim för kabeln, 0,02 tim i optotillägg och 0,01 tim i najning per meter, och gelén hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "NAJNING PÅ HORISONTELL KABELSTEGE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207538100",
+      "tsk_work_description": "NAJNING ENSTAKA KABEL",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.01,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "NAJTRÅD ROSTFRI 1,25 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0630828",
+      "tsk_material_name": "NAJTRÅD ROSTFRI 1,25 MM VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6.6,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "FIBERKABEL 4 SINGELMODE PÅ KABELSTEGE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536101",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 1",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "4978237",
+      "tsk_material_name": "ACTASSI OS2 4X9/125 LÖST RÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 52.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG OPTOKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536181",
+      "tsk_work_description": "TILLÄGG OPTOK. SPEC 1",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

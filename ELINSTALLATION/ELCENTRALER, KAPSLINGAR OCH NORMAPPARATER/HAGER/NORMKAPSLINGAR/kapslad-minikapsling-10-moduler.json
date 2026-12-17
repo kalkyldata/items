@@ -1,7 +1,7 @@
 {
   "itm_name": "KAPSLAD MINIKAPSLING 10 MODULER",
   "itm_description": "MINIKASPLING 10 MODULER I PLAST KAPSLAD IP65 PÅ VÄGG OAVSETT UNDERLAG INKL UPPSKALNING AV KABEL, INKOPPLING AV LEDARE, FÄSTMATERIAL, GRUPPFÖRTECKNING, ANSLUTNINGAR FÖR PE/N OCH MÄRKNING.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/VE110S.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "NORMKAPSLINGAR",
     "ELCENTRAL"
@@ -106,7 +106,7 @@
       "tsk_construction_stage": "Montage apparater",
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
-      "tsk_work_task_duration": 2.22,
+      "tsk_work_task_duration": 2.35,
       "tsk_material_number": "2281654",
       "tsk_material_name": "NORMKAPSL 10M VE110N IP65",
       "tsk_material_type": "SV-ENR",

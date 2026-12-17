@@ -1,0 +1,51 @@
+{
+  "itm_name": "FIBERKABEL 48 SINGELMODE I VP-RÖR",
+  "itm_description": "48 SINGELMODEFIBRER (24 FIBERPAR) I FYRA LÖSA RÖR MED GEL, NEXANS GRHQ G657A1, OMKRING 7 MM. KABELN DRAS I ETT BEFINTLIGT VP-RÖR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "29490498-805-00",
+    "HALOGENFRI"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är omkring 7 mm och dras som signalkabel t.o.m. 10 mm, 0,03 tim, plus optotillägg 0,02 tim per meter, och gelén i de lösa rören hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FIBERKABEL 48 SINGELMODE I VP-RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536110",
+      "tsk_work_description": "KABEL TOM 10 MM SPEC 0",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "4977780",
+      "tsk_material_name": "GRHQ 48 G657A1",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 95.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG OPTOKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536180",
+      "tsk_work_description": "TILLÄGG OPTOK. SPEC 0",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

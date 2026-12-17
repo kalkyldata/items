@@ -1,0 +1,69 @@
+{
+  "itm_name": "FIBERKABEL 96 SINGELMODE PÅ BETONG",
+  "itm_description": "96 SINGELMODEFIBRER (48 FIBERPAR) I ÅTTA LÖSA RÖR MED GEL, NEXANS GRHQ G657A1, OMKRING 8 MM. KABELN FÄSTS MED SKRUVCLIPS PÅ BETONGVÄGG, FEM FÄSTEN PER METER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "29490598-805-00",
+    "HALOGENFRI",
+    "PÅ VÄGG"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är omkring 8 mm och på vägg är tiden t.o.m. 10 mm 0,10 tim plus skruvklammer 0,03 tim per meter, utan optotillägg, och gelén hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUVCLIPS 7-10 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1504306",
+      "tsk_material_name": "SKRUVCLIPS 7-10 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 274.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG VID FÖRLÄGGNING MED SKRUVKLAMMER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536202",
+      "tsk_work_description": "TILLÄGG SKRUVKLAMMER",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "FIBERKABEL 96 SINGELMODE PÅ BETONG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536112",
+      "tsk_work_description": "KABEL TOM 10MM SPEC 2",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "4977790",
+      "tsk_material_name": "GRHQ 96 G657A1",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 165.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

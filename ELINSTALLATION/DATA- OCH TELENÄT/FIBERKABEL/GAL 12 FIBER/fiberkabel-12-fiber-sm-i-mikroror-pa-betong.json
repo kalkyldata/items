@@ -1,0 +1,109 @@
+{
+  "itm_name": "FIBERKABEL 12 SINGELMODE I MIKRORÖR PÅ BETONG",
+  "itm_description": "12 SINGELMODEFIBRER (6 FIBERPAR), HEXATRONIC GAL 12 G657A1, REDAN INBLÅST I MIKRORÖR 5/3,5. RÖRET FÄSTS MED SKRUVKLAMMER, PLUGG OCH SKRUV PÅ BETONGVÄGG, FEM FÄSTEN PER METER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "NANOKABEL",
+    "OS2",
+    "BLÅSFIBER",
+    "OPTISK",
+    "SM",
+    "GALD",
+    "H4019050/12AH-4",
+    "PÅ VÄGG",
+    "TK 5-7"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "12 fibrer är 6 fiberpar och kabeln är redan inblåst i röret, klammer TK 5-7 skruvas i plugg, och blåsningen 2020805100 är omräknad från 0,03 tim per 10 m till 0,003 tim per meter."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUVKLAMMER 5-7 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1504006",
+      "tsk_material_name": "KLAMMER TK 5-7 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 431.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "PLUGG 5,5X25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1507226",
+      "tsk_material_name": "PLUGG GUL 5,5X25",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 108.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELEKTRIKERSKRUV 4,2X25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1547214",
+      "tsk_material_name": "MONT SKRUV TEL-C5M 4,2X25",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 705.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MIKRORÖR 5/3,5 PÅ BETONG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020800102",
+      "tsk_work_description": "OPTOSKYDDRÖR TOM 10MM UTV SYNLIGT",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "5044767",
+      "tsk_material_name": "MIKRORÖR 5/3,5 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 22.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BLÅSA FIBERKABEL 12 SINGELMODE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020805100-1M",
+      "tsk_work_description": "BLÅSA FIBER PER METER",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.003,
+      "tsk_material_number": "4988648",
+      "tsk_material_name": "GAL 12 G657A1 T4000",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 29.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

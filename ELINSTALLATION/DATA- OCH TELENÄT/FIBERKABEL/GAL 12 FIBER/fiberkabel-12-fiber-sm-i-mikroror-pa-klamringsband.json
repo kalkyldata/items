@@ -1,0 +1,108 @@
+{
+  "itm_name": "FIBERKABEL 12 SINGELMODE I MIKRORÖR PÅ KLAMRINGSBAND",
+  "itm_description": "12 SINGELMODEFIBRER (6 FIBERPAR), HEXATRONIC GAL 12 G657A1, REDAN INBLÅST I MIKRORÖR 5/3,5. RÖRET FÄSTS MED BUNTBAND PÅ KLAMRINGSBAND, INKLUSIVE BAND OCH BETONGSKRUV.",
+  "itm_image": "",
+  "itm_keywords": [
+    "NANOKABEL",
+    "OS2",
+    "BLÅSFIBER",
+    "OPTISK",
+    "SM",
+    "GALD",
+    "H4019050/12AH-4",
+    "MP-801A"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "12 fibrer är 6 fiberpar och kabeln är redan inblåst i röret, klamringsbandet är ankarskena med fyra fästpunkter där 209580110 är 0,54 tim/m och röret på skenan 2020800101 är 0,03 tim/m, och blåsningen 2020805100 är omräknad från 0,03 tim per 10 m till 0,003 tim per meter."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KLAMRINGSBAND 15 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209580110",
+      "tsk_work_description": "ANKARSKENA 4FÄSTP OAVS UNDERLAG M",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.54,
+      "tsk_material_number": "1116012",
+      "tsk_material_name": "KLAMRINGSBAND 15MM ALU",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.4,
+      "tsk_material_user_price": 340.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV 7,5X50",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556621",
+      "tsk_material_name": "BETONGSKRUV 7,5X50 FZV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 3540.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BUNTBAND 200 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516068",
+      "tsk_material_name": "BUNTBAND T30L SVA 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 142.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MIKRORÖR 5/3,5 PÅ KLAMRINGSBAND",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020800101",
+      "tsk_work_description": "OPTOSKYDDRÖR TOM 10MM ANKARSKENA",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "5044767",
+      "tsk_material_name": "MIKRORÖR 5/3,5 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 22.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BLÅSA FIBERKABEL 12 SINGELMODE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020805100-1M",
+      "tsk_work_description": "BLÅSA FIBER PER METER",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.003,
+      "tsk_material_number": "4988648",
+      "tsk_material_name": "GAL 12 G657A1 T4000",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 29.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

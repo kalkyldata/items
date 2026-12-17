@@ -1,10 +1,10 @@
 {
   "itm_name": "HÄNVISNINGSARMATUR KAMIC LOUNGE LED",
   "itm_description": "WIREUPPHÄNGD UTRYMNINGSSKYLT TYP LOUNGE LED MED KAPSLINGSKLASS IP30, LÄSAVTÅND 30 M OCH MAX WIRELÄNGD 48 CM. MED INTERN BATTERIDRIFT, DRIFTTID 1 TIM OCH AUTOMATISKT SJÄLVTEST. MONTERAD I TAK. FÖR ENKEL- ELLER DUBBELSIDIG HÄNVISNING. INKLUSIVE FÄSTMATERIAL OCH PIKTOGRAM.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/7348740_image1_800.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "Belysningsarmaturer IP30",
-	"Vajer",
+    "Vajer",
     "Nödbelysning"
   ],
   "itm_quantity": 1,
@@ -18,7 +18,7 @@
       "tsk_construction_stage": "4",
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
-      "tsk_work_task_duration": 0.20,
+      "tsk_work_task_duration": 0.16,
       "tsk_material_number": "7348740",
       "tsk_material_name": "LOUNGE LED AT",
       "tsk_material_type": "SV-ENR",

@@ -1,0 +1,51 @@
+{
+  "itm_name": "FIBERKABEL 12 SINGELMODE I VP-RÖR",
+  "itm_description": "12 SINGELMODEFIBRER (6 FIBERPAR) I LÖST RÖR MED GEL, SCHNEIDER ACTASSI OS2. KABELN DRAS I ETT BEFINTLIGT VP-RÖR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "VDICD52512L",
+    "HALOGENFRI"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är omkring 6 mm och dras som signalkabel t.o.m. 7 mm, 0,02 tim, plus optotillägg 0,02 tim per meter, och gelén i det lösa röret hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FIBERKABEL 12 SINGELMODE I VP-RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536100",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 0",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "4978267",
+      "tsk_material_name": "ACTASSI OS2 12X9/125 LÖST RÖR",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 75.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG OPTOKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536180",
+      "tsk_work_description": "TILLÄGG OPTOK. SPEC 0",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

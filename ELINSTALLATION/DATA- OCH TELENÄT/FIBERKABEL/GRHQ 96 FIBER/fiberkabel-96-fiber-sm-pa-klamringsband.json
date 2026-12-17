@@ -1,0 +1,103 @@
+{
+  "itm_name": "FIBERKABEL 96 SINGELMODE PÅ KLAMRINGSBAND",
+  "itm_description": "96 SINGELMODEFIBRER (48 FIBERPAR) I ÅTTA LÖSA RÖR MED GEL, NEXANS GRHQ G657A1, OMKRING 8 MM. KABELN FÄSTS MED BUNTBAND PÅ KLAMRINGSBAND, INKLUSIVE BAND OCH BETONGSKRUV.",
+  "itm_image": "",
+  "itm_keywords": [
+    "29490598-805-00",
+    "HALOGENFRI",
+    "MP-801A"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är omkring 8 mm, och på klamringsband är bandet 0,54 tim, kabeln t.o.m. 10 mm 0,03 tim och optotillägget 0,02 tim per meter, och gelén hör till avslutningen."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KLAMRINGSBAND 15 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209580110",
+      "tsk_work_description": "ANKARSKENA 4FÄSTP OAVS UNDERLAG M",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.54,
+      "tsk_material_number": "1116012",
+      "tsk_material_name": "KLAMRINGSBAND 15MM ALU",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.4,
+      "tsk_material_user_price": 340.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV 7,5X50",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556621",
+      "tsk_material_name": "BETONGSKRUV 7,5X50 FZV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 3540.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BUNTBAND 200 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516068",
+      "tsk_material_name": "BUNTBAND T30L SVA 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 142.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "FIBERKABEL 96 SINGELMODE PÅ KLAMRINGSBAND",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536111",
+      "tsk_work_description": "KABEL TOM 10 MM SPEC 1",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "4977790",
+      "tsk_material_name": "GRHQ 96 G657A1",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 165.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG OPTOKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536181",
+      "tsk_work_description": "TILLÄGG OPTOK. SPEC 1",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
