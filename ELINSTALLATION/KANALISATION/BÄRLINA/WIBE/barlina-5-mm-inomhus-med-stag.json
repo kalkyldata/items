@@ -1,0 +1,71 @@
+{
+  "itm_name": "BÄRLINA 5 MM INOMHUS MED STAG",
+  "itm_description": "FÖRZINKAD STÅLTRÅD 5 MM, PER METER, FÖR KABEL OCH ARMATUR I TAK INOMHUS. INKLUSIVE ETT BÄRFÄSTE HT-33 OCH EN ELFÖRZINKAD BETONGSKRUV PER FEM METER. ÄNDFÄSTEN INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "WIBE",
+    "HT-2309",
+    "VAJER",
+    "WIRE",
+    "STÅLLINA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Ett bärfäste per fem meter är 0,2 per meter. HT-33 sitter utan linlås och skruvklämma, så stagtiden är 503 rad 10, 2012503100, 0,12 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BÄRLINA 5 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012505100",
+      "tsk_work_description": "UTDRAGA OCH SPÄNNA LINA TOM 50 MM2",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1129503",
+      "tsk_material_name": "BÄRLINA HT-2309 5 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 99.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BÄRFÄSTE HT-33",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012503100",
+      "tsk_work_description": "FÄSTE OCH STAGTRÅD UTAN LINLÅS",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.2,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1129545",
+      "tsk_material_name": "BÄRFÄSTE HT-33",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 151.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV 7,5X50",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.2,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556620",
+      "tsk_material_name": "BETONGSKRUV 7,5X50 ELFÖRZ",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 2970.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "itm_name": "ÄNDFÄSTE BÄRLINA UTOMHUS PÅ BALK",
+  "itm_description": "VARMFÖRZINKAT BALKFÄSTE HT-11 MED ROSTFRITT LÅSRÖR HTR-68, FÖR ENA ÄNDEN AV EN 4 MM ROSTFRI BÄRLINA PÅ STÅLBALK.",
+  "itm_image": "",
+  "itm_keywords": [
+    "WIBE",
+    "HT-11",
+    "VAJER",
+    "WIRE",
+    "STÅLLINA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "4 mm-tråden är cirka 13 mm², så ändfästet är 2012501110, 0,42 tim per fäste. Låsröret är rostfritt och HT-11 varmförzinkat."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BALKFÄSTE HT-11",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012501110",
+      "tsk_work_description": "ÄNDFÄSTEN 10 TOM 25MM",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.42,
+      "tsk_material_number": "1129523",
+      "tsk_material_name": "BALKFÄSTE HT-11",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 731.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LÅSRÖR HTR-68",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1129565",
+      "tsk_material_name": "LÅSRÖR HTR-68 ROSTFRI",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 241.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

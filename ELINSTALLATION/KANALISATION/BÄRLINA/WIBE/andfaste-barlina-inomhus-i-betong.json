@@ -1,0 +1,71 @@
+{
+  "itm_name": "ÄNDFÄSTE BÄRLINA INOMHUS I BETONG",
+  "itm_description": "SPÄNNÖGLA HT-611 MED FÖRZINKAT LÅSRÖR HT-68 OCH EXPANDER M10, FÖR ENA ÄNDEN AV EN 5 MM BÄRLINA I BETONG INOMHUS.",
+  "itm_image": "",
+  "itm_keywords": [
+    "WIBE",
+    "HT-611",
+    "VAJER",
+    "WIRE",
+    "STÅLLINA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "5 mm-tråden är cirka 20 mm², så ändfästet är 2012501110, 0,42 tim per fäste."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012501110",
+      "tsk_work_description": "ÄNDFÄSTEN 10 TOM 25MM",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.42,
+      "tsk_material_number": "1129573",
+      "tsk_material_name": "SPÄNNÖGLA HT-611 M10X125",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 279.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LÅSRÖR HT-68",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1129563",
+      "tsk_material_name": "LÅSRÖR HT-68",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 156.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "EXPANDER M10X60",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1509424",
+      "tsk_material_name": "EXPANDER M10X60",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 1570.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

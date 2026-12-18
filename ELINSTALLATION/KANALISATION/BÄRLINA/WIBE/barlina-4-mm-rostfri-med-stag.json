@@ -1,0 +1,54 @@
+{
+  "itm_name": "BÄRLINA 4 MM ROSTFRI MED STAG",
+  "itm_description": "ROSTFRI STÅLTRÅD 4 MM, PER METER, FÖR KABEL OCH ARMATUR UTOMHUS. INKLUSIVE ETT VARMFÖRZINKAT BALKFÄSTE HT-31 PER FEM METER. ÄNDFÄSTEN INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "WIBE",
+    "HTR-2324",
+    "VAJER",
+    "WIRE",
+    "STÅLLINA"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "HT-31 är en skruvklämma på balk, ett per fem meter, så stagtiden är 503 rad 11, 2012503110, 0,21 tim. Rostfritt takfäste saknas."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BÄRLINA 4 MM ROSTFRI",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012505100",
+      "tsk_work_description": "UTDRAGA OCH SPÄNNA LINA TOM 50 MM2",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "1129517",
+      "tsk_material_name": "BÄRLINA HTR-2324 4 MM RF",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 169.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BALKFÄSTE HT-31",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2012503110",
+      "tsk_work_description": "FÄSTE OCH STAGTRÅD MED SKRUVKLÄMMA",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.2,
+      "tsk_work_task_duration": 0.21,
+      "tsk_material_number": "1129543",
+      "tsk_material_name": "BÄRFÄSTE HT-31",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 186.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
