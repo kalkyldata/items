@@ -1,0 +1,70 @@
+{
+  "itm_name": "FIRETUF FRHF-EMC 4X6/6 PÅ LINA",
+  "itm_image": "",
+  "itm_description": "FIRETUF FRHF-EMC 4x6/6. Brandresistent kabel. På bärlina inklusive najtråd.",
+  "itm_keywords": [
+    "KABEL",
+    "CPR",
+    "BRANDRESISTENT",
+    "BRANDSÄKER",
+    "BRANDTÅLIG",
+    "FI-N1XCZ1-R",
+    "FI-N1XCZ1-S",
+    "EMC-SKÄRM",
+    "SKÄRMAD",
+    "SVART",
+    "HALOGENFRI",
+    "ES-N1XV-K",
+    "SKÄRMAD 5G6",
+    "KABEL PÅ VAJER",
+    "KABEL PÅ WIRE",
+    "FREKVENSOMFORMARE",
+    "MOTORKABEL",
+    "FREKVENSOMRIKTARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "207518116 är bärlinakolumnen för lågspänningskabel 4–6 mm², 0,05 tim/m, och najtråden är 1 m per meter kabel med tiden i kabelraden."
+    },
+    {
+      "text": "EMC-skärmad brandresistent kabel när kretsen ska fungera i brand och installationen kräver EMC, till exempel motorkabel till brandgasfläkt."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "NAJTRÅD ROSTFRI 1,25 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0630828",
+      "tsk_material_name": "NAJTRÅD ROSTFRI 1,25 MM VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6.6,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "FIRETUF FRHF-EMC 5G6 PÅ LINA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518116",
+      "tsk_work_description": "LSP KABLAR BÄRLINA 4-6 KVMM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "0058610",
+      "tsk_material_name": "FIRETUF FRHF-EMC 4X6/6",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1255.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

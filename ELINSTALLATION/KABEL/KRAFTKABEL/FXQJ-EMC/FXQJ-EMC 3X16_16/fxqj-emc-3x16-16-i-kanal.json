@@ -1,0 +1,45 @@
+{
+  "itm_name": "FXQJ-EMC 3X16/16 I KANAL",
+  "itm_description": "FXQJ-EMC 3X16/16 i matar-, kabel-, fönsterbänks- eller installationskanal.",
+  "itm_image": "",
+  "itm_keywords": [
+    "KABEL",
+    "CPR",
+    "KOPPAR",
+    "KOPPARKABEL",
+    "FKKJ",
+    "SVART",
+    "HALOGENFRI",
+    "N1XCZ1-R",
+    "FREKVENSOMFORMARE",
+    "MOTORKABEL",
+    "SKÄRMAD",
+    "JORDKABEL",
+    "FREKVENSOMRIKTARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "EMC-skärmad kabel för installationer med EMC-krav, till exempel motorkabel från frekvensomformare."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FXQJ-EMC 3X16/16 I KANAL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518127",
+      "tsk_work_description": "LSP KABLAR INST KANAL 10-16 KVMM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.08,
+      "tsk_material_number": "0054030",
+      "tsk_material_name": "FXQJ EMC 3X16/16",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 700.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

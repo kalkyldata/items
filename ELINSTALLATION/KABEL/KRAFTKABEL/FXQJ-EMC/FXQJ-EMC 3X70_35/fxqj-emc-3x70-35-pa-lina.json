@@ -1,0 +1,67 @@
+{
+  "itm_name": "FXQJ-EMC 3X70/35 PÅ LINA",
+  "itm_image": "",
+  "itm_description": "FXQJ-EMC 3x70/35 på bärlina inklusive buntband.",
+  "itm_keywords": [
+    "KABEL",
+    "CPR",
+    "KOPPAR",
+    "KOPPARKABEL",
+    "FKKJ",
+    "SVART",
+    "HALOGENFRI",
+    "N1XCZ1-R",
+    "KABEL PÅ VAJER",
+    "KABEL PÅ WIRE",
+    "FREKVENSOMFORMARE",
+    "MOTORKABEL",
+    "SKÄRMAD",
+    "JORDKABEL",
+    "FREKVENSOMRIKTARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "207518146 är bärlinakolumnen för lågspänningskabel 50–70 mm², 0,14 tim/m."
+    },
+    {
+      "text": "EMC-skärmad kabel för installationer med EMC-krav, till exempel motorkabel från frekvensomformare."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "FXQJ-EMC 3X70/35 PÅ LINA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518146",
+      "tsk_work_description": "LSP KABLAR BÄRLINA 50-70 KVMM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "0018070",
+      "tsk_material_name": "FXQJ EMC 3X70/35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2715.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 328.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

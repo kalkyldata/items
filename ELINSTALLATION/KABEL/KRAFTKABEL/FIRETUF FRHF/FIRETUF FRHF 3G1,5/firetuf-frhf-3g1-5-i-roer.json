@@ -1,0 +1,36 @@
+{
+  "itm_name": "FIRETUF FRHF 3G1,5 I RÖR",
+  "itm_description": "FIRETUF FRHF 3G1,5. 500 V. BRANDRESISTENT KABEL. I BEFINTLIGT RÖR",
+  "itm_image": "",
+  "itm_keywords": [
+    "KABEL",
+    "CPR",
+    "BRANDRESISTENT",
+    "BRANDSÄKER",
+    "BRANDTÅLIG",
+    "SVART",
+    "HALOGENFRI",
+    "FI-N05XZ1-U"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "FIRETUF FRHF 3G1,5 I RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518104",
+      "tsk_work_description": "LSP KABLAR RÖR T O M 2,5KVMM",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "0476300",
+      "tsk_material_name": "FIRETUF FRHF 500V 3G1,5",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 245.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
