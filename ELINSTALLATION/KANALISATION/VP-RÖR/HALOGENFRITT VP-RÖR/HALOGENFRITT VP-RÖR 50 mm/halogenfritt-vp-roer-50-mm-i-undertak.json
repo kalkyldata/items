@@ -1,7 +1,7 @@
 {
   "itm_name": "HALOGENFRITT VP-RÖR 50 mm I UNDERTAK",
   "itm_description": "HALOGENFRITT VP-RÖR 50 mm I UNDERTAK INKLUSIVE KLAMMER.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/vprorhf.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "VPRÖR",
     "VP-RÖR",
@@ -12,7 +12,11 @@
     "KABELRÖR"
   ],
   "itm_quantity": 1,
-  "itm_comments": [],
+  "itm_comments": [
+    {
+      "text": "206503115 är dold förläggning av VP-rör 25–50 mm oavsett fästmetod, 0,08 tim/m."
+    }
+  ],
   "itm_tasks": [
     {
       "tsk_name": "SKARVMUFF 50",
@@ -28,6 +32,57 @@
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 0.3,
       "tsk_material_user_price": 9.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 286.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKRUVKLAMMER AP 50",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1506046",
+      "tsk_material_name": "SKRUVKLAMMER AP 50 100ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 198.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "HALOGENFRITT VP-RÖR 50 mm I UNDERTAK",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206503115",
+      "tsk_work_description": "DOLD VP-RÖR 25-50 OAVSETT UNDERL",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.08,
+      "tsk_material_number": "1416747",
+      "tsk_material_name": "VP-RÖR 50MM 320N HF, 3M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 152.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }

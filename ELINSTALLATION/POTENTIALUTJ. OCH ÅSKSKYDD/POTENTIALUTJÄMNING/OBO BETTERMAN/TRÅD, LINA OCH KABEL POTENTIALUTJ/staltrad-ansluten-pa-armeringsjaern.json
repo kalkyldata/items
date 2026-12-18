@@ -1,7 +1,7 @@
 {
   "itm_name": "STÅLTRÅD ANSLUTEN PÅ ARMERINGSJÄRN",
   "itm_description": "STÅLTRÅD TYP RUNDLEDARE AV VARMFÖRZINKAT STÅL MED DIAMETER 8 MM OCH TVÄRSNITT 50 mm² MONTERAD OCH ANSLUTEN PÅ ARMERINGSJÄRN ELLER ARMERINGSPLATTA.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/e0681315.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "POTENTIALUTJÄMNING",
     "SKYDDSUTJÄMNING",
@@ -37,7 +37,7 @@
       "tsk_construction_stage": "Kabelförläggning i platta/mark",
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 0.5,
-      "tsk_work_task_duration": 0.04,
+      "tsk_work_task_duration": 0.08,
       "tsk_material_number": "0681593",
       "tsk_material_name": "VARIO-SNABBFÖRBINDN ST 6-10MM",
       "tsk_material_type": "SV-ENR",
