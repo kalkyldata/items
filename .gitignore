@@ -10,6 +10,9 @@
 # -----------------------------------------------------------------------
 private-data/
 
+# Lokal arbetsinstruktion för produktbilder. Ska inte ligga i det publika repot.
+ELINSTALLATION/.cursor/rules/produktbilder.mdc
+
 # -----------------------------------------------------------------------
 # Python-brus
 # -----------------------------------------------------------------------

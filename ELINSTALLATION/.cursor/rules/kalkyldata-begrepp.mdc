@@ -15,6 +15,8 @@ Material med E-nummer: `tsk_material_type` `SV-ENR` och `tsk_material_number`. E
 
 `itm_quantity` multiplicerar hela artikelns tid och material. Uppgiftens tid = `tsk_total_quantity` × `tsk_work_task_duration`. Uppgiftens material = `tsk_total_quantity` × `tsk_material_amount` × `tsk_material_user_price`. Summor skrivs inte in i filen.
 
+Uppgifter som är helt identiska slås ihop till en rad. Lägg ihop `tsk_total_quantity`. Samma namn räcker inte: skiljer sig tid, kod eller material åt ska raderna vara kvar var för sig.
+
 Ackordstidslistan är uppdelad lista, del, grupp, rad och tillägg. Koden `208502101` är lista 20, del 8, grupp 502, rad 10, tillägg 1. En kod som listan anger per tio meter räknas om till per meter genom en egen kod eller `Övrig tid`, och förklaras i `itm_comments`.
 
 Utförlig källa: `AGENTS.md` och https://kalkyldata.github.io/docs-kalkyldata/avancerat/json-format/

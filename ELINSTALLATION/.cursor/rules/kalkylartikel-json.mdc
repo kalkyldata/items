@@ -18,6 +18,8 @@ Tillverkare i prislistan behöver inte vara ifylld. Välj det E-nummer som finns
 
 Sätt `tsk_construction_stage` och `tsk_resource_type` så raden kan grupperas. Återanvänd värden från artiklar i samma mapp.
 
+Uppgifter som är helt identiska i namn, kod, tid, material, mängd, pris, byggdel och resurs slås ihop till en rad. Antalet läggs i `tsk_total_quantity`. Fyra skruvar till tavlan och två likadana till plinten är en rad med sex, inte två rader. Samma namn med olika tid eller kod, till exempel två laddboxar där bara stolpresningen skiljer, ska inte slås ihop.
+
 Kommentarer som ska synas ligger i `itm_comments` som `{ "text": "..." }`. Skriv bara det som inte framgår av artikeln, till exempel i beskrivningen eller uppgifterna, eller det som behöver ett förtydligande. En mening. Ange inte reservpris för material med E-nummer, `SV-ENR`. `tsk_comments` visas inte; lägg inte förklaringar där.
 
 `itm_name`, `itm_description` och `itm_keywords` söks tillsammans. Upprepa inte i sökorden sådant som redan står i namn eller beskrivning. Tillverkarens typbeteckning ska vara ett sökord när den inte redan står där, till exempel `IS 2160`. I övrigt högst ett par ord som en elektriker skulle söka på och som inte redan står i namn eller beskrivning. Behåll sökord som redan finns, om de inte bara upprepar namn eller beskrivning.

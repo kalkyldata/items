@@ -6,7 +6,7 @@ Det här är katalogen `ELINSTALLATION` i https://github.com/kalkyldata/items. F
 
 ## Filer för den som arbetar med artiklarna
 
-`AGENTS.md` och `.cursor/rules/` är avsiktligt spårade i git. De är inte byggartefakter. Den som klonar repot får samma arbetsregler som används här, oavsett om arbetet görs i Cursor eller av en annan assistent som läser `AGENTS.md`.
+`AGENTS.md` och `.cursor/rules/` är avsiktligt spårade i git, utom `produktbilder.mdc`. Den filen ligger kvar på datorn och är gitignorerad, så instruktionen för att hämta bilder inte syns publikt. Övriga regler är inte byggartefakter. Den som klonar repot får samma arbetsregler som används här, oavsett om arbetet görs i Cursor eller av en annan assistent som läser `AGENTS.md`.
 
 | Fil | När den används |
 | --- | --- |
@@ -14,7 +14,7 @@ Det här är katalogen `ELINSTALLATION` i https://github.com/kalkyldata/items. F
 | `.cursor/rules/kalkyldata-begrepp.mdc` | Alltid, i Cursor. Begrepp, nivåer och hur tid och material räknas. |
 | `.cursor/rules/kalkylartikel-json.mdc` | När en `*.json`-fil är öppen i Cursor. Fält, filnamn, uppslag och kommentarer. |
 | `.cursor/rules/check-json-innan-push.mdc` | Alltid. Kör `python check_json.py --items-root ELINSTALLATION` från rotmappen `items` innan push, och påminn om det. |
-| `.cursor/rules/produktbilder.mdc` | När nya kalkylartiklar skapas eller produktbilder saknas. Hämta, stämpla och lägg upp bilder för E-nummer. |
+| `.cursor/rules/produktbilder.mdc` | Lokal fil, gitignorerad. När nya kalkylartiklar skapas eller produktbilder saknas. |
 
 Reglerna upprepar bara det som behövs för att skriva en korrekt fil. Docs-sajten är källan om något i reglerna och sajten säger olika saker. Uppdatera då regeln så att den följer sajten.
 
