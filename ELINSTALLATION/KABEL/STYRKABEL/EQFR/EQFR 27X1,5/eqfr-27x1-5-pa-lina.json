@@ -1,0 +1,56 @@
+{
+  "itm_name": "EQFR 27X1,5 PÅ LINA",
+  "itm_image": "",
+  "itm_description": "EQFR 27x1,5 på bärlina inklusive buntband.",
+  "itm_keywords": [
+    "EQQR",
+    "EKKR",
+    "HALOGENFRI",
+    "STYRKABEL",
+    "SE-N05Z1Z1-U",
+    "KABEL PÅ VAJER",
+    "KABEL PÅ WIRE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "207512125 är bärlinakolumnen för styrkabel 21–30 ledare, 0,07 tim/m, samma tid som kabelskyddsrör."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 328.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "EQFR 27X1,5 PÅ LINA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207512125",
+      "tsk_work_description": "STYR KABLAR BÄRLINA 21-30 LEDARE",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "0120010",
+      "tsk_material_name": "EQFR PURE 27X1,5 GRÅ",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 235.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

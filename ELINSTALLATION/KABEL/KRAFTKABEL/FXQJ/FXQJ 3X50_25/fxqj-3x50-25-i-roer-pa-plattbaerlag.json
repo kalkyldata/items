@@ -1,7 +1,7 @@
 {
   "itm_name": "FXQJ 3X50/25 I RÖR PÅ PLATTBÄRLAG",
   "itm_description": "FXQJ 3X50/25 I RÖR PÅ PLATTBÄRLAG, FILIGRANBJÄLKLAG ELLER PLANBJÄLKLAG INKLUSIVE VP-RÖR OCH BUNTBAND.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/Fkkj4.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "KABEL",
     "CPR",
@@ -12,7 +12,9 @@
     "HALOGENFRI",
     "N1XCZ1-R",
     "I VALV",
-    "PÅ VALV"
+    "PÅ VALV",
+    "SKÄRMAD",
+    "JORDKABEL"
   ],
   "itm_quantity": 1,
   "itm_comments": [],
@@ -77,11 +79,11 @@
       "tsk_quantity_unit": "m",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.12,
-      "tsk_material_number": "0058800",
-      "tsk_material_name": "FXQJ-EMC PURE 3X50 FV/25",
+      "tsk_material_number": "0028820",
+      "tsk_material_name": "FXQJ 3X50/25",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
-      "tsk_material_user_price": 695.0,
+      "tsk_material_user_price": 1910.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }

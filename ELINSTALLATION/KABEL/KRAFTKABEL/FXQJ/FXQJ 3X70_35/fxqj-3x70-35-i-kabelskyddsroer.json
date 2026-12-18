@@ -1,0 +1,37 @@
+{
+  "itm_name": "FXQJ 3X70/35 I KABELSKYDDSRÖR",
+  "itm_description": "FXQJ 3X70/35 I KABELSKYDDSRÖR ELLER I BLOCKERAD KANAL.",
+  "itm_image": "",
+  "itm_keywords": [
+    "CPR",
+    "KOPPAR",
+    "KOPPARKABEL",
+    "FKKJ",
+    "SVART",
+    "HALOGENFRI",
+    "N1XCZ1-R",
+    "SKÄRMAD",
+    "JORDKABEL"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "FXQJ 3X70/35 I KABELSKYDDSRÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518146",
+      "tsk_work_description": "LSP KABLAR BÄRLINA 50-70 KVMM",
+      "tsk_construction_stage": "Infälld kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.14,
+      "tsk_material_number": "0028830",
+      "tsk_material_name": "FXQJ 3X70/35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2655.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

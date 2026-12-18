@@ -1,7 +1,7 @@
 {
   "itm_name": "FXQJ 3X50/25 PÅ STEGE",
   "itm_description": "FXQJ 3x50/25 på vertikal eller horisontell kabelstege eller kabelhylla inklusive buntband.",
-  "itm_image": "https://raw.githubusercontent.com/kalkyldata/items/main/ASSETS/IMAGES/ELINSTALLATION/Fkkj4.jpg",
+  "itm_image": "",
   "itm_keywords": [
     "KABEL",
     "CPR",
@@ -10,7 +10,9 @@
     "FKKJ",
     "SVART",
     "HALOGENFRI",
-    "N1XCZ1-R"
+    "N1XCZ1-R",
+    "SKÄRMAD",
+    "JORDKABEL"
   ],
   "itm_quantity": 1,
   "itm_comments": [],
@@ -24,11 +26,11 @@
       "tsk_quantity_unit": "m",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.09,
-      "tsk_material_number": "0058800",
-      "tsk_material_name": "FXQJ-EMC PURE 3X50 FV/25",
+      "tsk_material_number": "0028820",
+      "tsk_material_name": "FXQJ 3X50/25",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
-      "tsk_material_user_price": 695.0,
+      "tsk_material_user_price": 1910.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     },
