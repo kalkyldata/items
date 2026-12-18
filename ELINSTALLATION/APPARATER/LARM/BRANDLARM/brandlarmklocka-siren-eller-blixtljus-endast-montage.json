@@ -1,0 +1,51 @@
+{
+  "itm_name": "BRANDLARMKLOCKA, SIREN ELLER BLIXTLJUS, ENDAST MONTAGE",
+  "itm_description": "MONTAGE AV TILLHANDAHÅLLET MATERIAL. KLOCKA, SIREN, BLIXTLJUS ELLER SUMMER MED BLIXT, EN APPARAT.",
+  "itm_image": "https://img.kalkyldata.se/products/brandlarm-larmdon.jpg",
+  "itm_keywords": [
+    "LARMDON",
+    "VÄGGSUMMER"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Driftsättning görs av UE."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LARMKLOCKA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020604400",
+      "tsk_work_description": "BRANDLARMSKLOCKA/SIREN/BLIXTLJUS",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.2,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
