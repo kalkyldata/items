@@ -1,0 +1,51 @@
+{
+  "itm_name": "KOPPLINGSPLINT 10 PAR BRANDLARM",
+  "itm_description": "RÖD KOPPLINGSPLINT 10 PAR FÖR STAMKABELN. PÅ VÄGG, INKLUSIVE TVÅ SKRUVAR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "LARMPLINT",
+    "KP-1R"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är plint, 0,02 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "KOPPLINGSPLINT 10 PAR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020524150",
+      "tsk_work_description": "PLINT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "6301478",
+      "tsk_material_name": "KOPPLINGSPLINT 10-PAR RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 959.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

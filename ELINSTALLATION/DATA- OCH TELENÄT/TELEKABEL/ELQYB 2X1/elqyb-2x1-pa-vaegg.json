@@ -1,0 +1,50 @@
+{
+  "itm_name": "ELQYB 2X1 PÅ VÄGG",
+  "itm_description": "HALOGENFRI BRANDLARMSKABEL ELQYB 2X1 RÖD, UTVÄNDIGT KLAMRAD PÅ VÄGG, GOLVLIST, DÖRRFODER ELLER TAKLIST.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELOYB"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är 5,6 mm. Listan har ingen väggkod under 10 mm och inget brandlarmstillägg på vägg."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SPIKKLAMMER 3-5 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1501506",
+      "tsk_material_name": "CLIPS C3-5 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 229.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELQYB 2X1 PÅ VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536112",
+      "tsk_work_description": "KABEL TOM 10MM SPEC 2",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "4800550",
+      "tsk_material_name": "ELQYB XTRA 1X2X1,0 RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 33.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

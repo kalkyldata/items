@@ -1,0 +1,67 @@
+{
+  "itm_name": "ELQYB 10X2X1 PH90 PÅ VÄGG",
+  "itm_description": "BARA NÄR KRETSEN SKA FUNGERA I BRAND I 90 MINUTER. BRANDRESISTENT ELQYB 10X2X1 PH90 RÖD. UTVÄNDIGT PÅ VÄGG MED STÅLKLAMMER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "AS-FE-180"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är 16,4 mm. Listan har inget brandlarmstillägg på vägg."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "ENKELKLAMMER JR 18 ICLIP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1505010",
+      "tsk_material_name": "ENKELKLAMMER JR 18 ICLIP",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 7.7,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 5.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELQYB 10X2X1 PH90 PÅ VÄGG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536142",
+      "tsk_work_description": "KABEL T O M 20MM SPEC 2",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.13,
+      "tsk_material_number": "4855510",
+      "tsk_material_name": "ELQYB 10X2X1,0 AS-FE-180/PH90",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 299.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

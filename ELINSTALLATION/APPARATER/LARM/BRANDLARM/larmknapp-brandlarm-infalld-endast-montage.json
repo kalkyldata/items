@@ -1,0 +1,85 @@
+{
+  "itm_name": "LARMKNAPP BRANDLARM INFÄLLD, ENDAST MONTAGE",
+  "itm_description": "MONTAGE AV TILLHANDAHÅLLET MATERIAL. INFÄLLD LARMKNAPP I APPARATDOSA PÅ REGEL I REGELVERK. DOSAN INGÅR.",
+  "itm_image": "https://img.kalkyldata.se/products/brandlarm-larmknapp-infalld.jpg",
+  "itm_keywords": [
+    "LARMTRYCKKNAPP",
+    "BIBRANDSKÅP"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Driftsättning görs av UE."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTAGESKRUV PLÅT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1545216",
+      "tsk_material_name": "PLÅTSKRUV TSE 4,2X31",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 534.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "APPARATDOSA ENKEL- OCH DUBBELGIPS",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206538104",
+      "tsk_work_description": "DOSA 80 MM P",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "1422242",
+      "tsk_material_name": "APPARATDOSA 13/26",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 128.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "REGELFÄSTE TRÄ ELLER PLÅT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1422235",
+      "tsk_material_name": "REGELFÄSTE TRÄ/PLÅT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 66.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LARMKNAPP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "2020600100",
+      "tsk_work_description": "LARMTRYCKKNAPP INFÄLLD",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.15,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

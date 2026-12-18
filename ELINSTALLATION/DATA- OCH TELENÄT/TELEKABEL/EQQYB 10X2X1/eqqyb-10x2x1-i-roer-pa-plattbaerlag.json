@@ -1,0 +1,118 @@
+{
+  "itm_name": "EQQYB 10X2X1 I RÖR PÅ PLATTBÄRLAG",
+  "itm_description": "HALOGENFRI STAMKABEL EQQYB 10X2X1 RÖD. I VP-RÖR 25 MM PÅ PLATTBÄRLAG, FILIGRANBJÄLKLAG ELLER PLANBJÄLKLAG INKLUSIVE BUNTBAND OCH RÖD TEJP VARANNAN METER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "STIGARE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är 15,5 mm, så tiden är till och med 16 mm, och brandlarmstillägget är 0,01 tim per meter."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 300X7,6 SV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1040.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "HALOGENFRITT VP-RÖR 25 mm PÅ PLATTBÄRLAG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206501112",
+      "tsk_work_description": "VP-RÖR 25-50 PÅ PLANBJÄLKLAG",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.06,
+      "tsk_material_number": "1416754",
+      "tsk_material_name": "VP-RÖR 25MM 750N HF",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 117.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKARVMUFF 25",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1400654",
+      "tsk_material_name": "SKARVMUFF 25MM VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.3,
+      "tsk_material_user_price": 12.9,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "RÖD ELTEJP, ETT VARV VARANNAN METER",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 0.5,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0752781",
+      "tsk_material_name": "ELTEJP T165 19X20 RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.004,
+      "tsk_material_user_price": 58.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "EQQYB 10X2X1 I RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536130",
+      "tsk_work_description": "KABEL TOM 16 MM SPEC 0",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.04,
+      "tsk_material_number": "4804670",
+      "tsk_material_name": "EQQYB EASY 10X2X1,0 RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 224.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG BRANDLARMSKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536170",
+      "tsk_work_description": "TILLÄGG BRANDLARMSK SPEC 0",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.01,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

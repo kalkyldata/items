@@ -1,0 +1,67 @@
+{
+  "itm_name": "ELQYB 1X2X1 PH90 PÅ STEGE",
+  "itm_description": "BARA NÄR KRETSEN SKA FUNGERA I BRAND I 90 MINUTER. BRANDRESISTENT ELQYB 1X2X1 PH90 RÖD. PÅ VERTIKAL ELLER HORISONTELL KABELSTEGE, ANKARSKENA, BÄRLINA, KABELHYLLA ELLER KABELRÄNNA INKLUSIVE NAJTRÅD.",
+  "itm_image": "",
+  "itm_keywords": [
+    "AS-FE-180"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är 6,3 mm, så tiden är till och med 7 mm, och brandlarmstillägget är 0,01 tim per meter."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "NAJTRÅD ROSTFRI 1,25 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0630828",
+      "tsk_material_name": "NAJTRÅD ROSTFRI 1,25 MM VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6.6,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELQYB 1X2X1 PH90 PÅ STEGE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536101",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 1",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.03,
+      "tsk_material_number": "4855500",
+      "tsk_material_name": "ELQYB 1X2X1,0 AS-FE-180/PH90",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 50.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG BRANDLARMSKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536171",
+      "tsk_work_description": "TILLÄGG BRANDLARMSK SPEC 1",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.01,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

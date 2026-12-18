@@ -1,0 +1,101 @@
+{
+  "itm_name": "ELQYB 2X1 I RÖR PÅ BETONG",
+  "itm_description": "HALOGENFRI BRANDLARMSKABEL ELQYB 2X1 RÖD I HALOGENFRITT VP-RÖR 16 MM PÅ BETONG, ELEMENTBETONG, TEGEL, LÄTTBETONG ELLER STÅL TOM 5 MM INKLUSIVE KLAMMER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELOYB"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Kabeln är 5,6 mm, så tiden är till och med 7 mm, och brandlarmstillägget är 0,01 tim per meter."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "HALOGENFRITT VP-RÖR 16 mm PÅ BETONG",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206503100",
+      "tsk_work_description": "UTV VP-RÖR 16-20 BET. TEG. LÄTTBET.",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.11,
+      "tsk_material_number": "1416742",
+      "tsk_material_name": "VP-RÖR 16MM 320N HF",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 37.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKARVMUFF 16 RÖD",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1400658",
+      "tsk_material_name": "SKARVMUFF 16MM RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.3,
+      "tsk_material_user_price": 20.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKRUVKLAMMER 14-18 VIT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1504312",
+      "tsk_material_name": "SKRUVCLIPS SC 14-18 VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 618.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELQYB 2X1 I RÖR",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536100",
+      "tsk_work_description": "KABEL TOM 7MM SPEC 0",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "4800550",
+      "tsk_material_name": "ELQYB XTRA 1X2X1,0 RÖD",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 33.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "TILLÄGG BRANDLARMSKABEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207536170",
+      "tsk_work_description": "TILLÄGG BRANDLARMSK SPEC 0",
+      "tsk_construction_stage": "2",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.01,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

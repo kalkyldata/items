@@ -1,0 +1,50 @@
+{
+  "itm_name": "SKYLT BRANDLARM, ENDAST MONTAGE",
+  "itm_description": "MONTAGE AV TILLHANDAHÅLLET MATERIAL. RÖD BRANDLARMSSKYLT PÅ VÄGG.",
+  "itm_image": "https://img.kalkyldata.se/products/brandlarm-skylt.jpg",
+  "itm_keywords": [
+    "MÄRKSKYLT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Både 75x52 mm och 160x50 mm är större än 7x3 cm, så tiden är märkskylt till och med 21x30 cm, 0,10 tim."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595110",
+      "tsk_work_description": "MÄRKSKYLT/RAM T O M 21 X 30 CM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.1,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
