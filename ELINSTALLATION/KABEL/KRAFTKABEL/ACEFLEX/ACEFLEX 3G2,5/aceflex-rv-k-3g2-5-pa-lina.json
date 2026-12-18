@@ -1,0 +1,58 @@
+{
+  "itm_name": "ACEFLEX 3G2,5 PÅ LINA",
+  "itm_image": "",
+  "itm_description": "ACEFLEX 3G2,5 på bärlina inklusive buntband.",
+  "itm_keywords": [
+    "KABEL",
+    "koppar",
+    "kopparkabel",
+    "aceflex rv-k",
+    "SVART",
+    "ES-N1XV-K",
+    "ACEFLEX RV-K 3G2",
+    "KABEL PÅ VAJER",
+    "KABEL PÅ WIRE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "207518106 är bärlinakolumnen för lågspänningskabel t.o.m. 2,5 mm², 0,04 tim/m."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 328.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ACEFLEX 3G2,5 PÅ LINA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518106",
+      "tsk_work_description": "LSP KABLAR BÄRLINA T O M 2,5KVMM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.04,
+      "tsk_material_number": "0004225",
+      "tsk_material_name": "ACEFLEX-PURE 3G2,5 T500",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 37.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

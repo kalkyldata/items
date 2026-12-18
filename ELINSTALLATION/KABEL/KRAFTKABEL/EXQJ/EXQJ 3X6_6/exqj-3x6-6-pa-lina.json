@@ -1,0 +1,59 @@
+{
+  "itm_name": "EXQJ 3X6/6 PÅ LINA",
+  "itm_image": "",
+  "itm_description": "EXQJ 3x6/6 på bärlina inklusive buntband.",
+  "itm_keywords": [
+    "KABEL",
+    "KOPPAR",
+    "KOPPARKABEL",
+    "CPR",
+    "EKKJ",
+    "SVART",
+    "HALOGENFRI",
+    "SE-N1XCZ1-U",
+    "KABEL PÅ VAJER",
+    "KABEL PÅ WIRE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "207518116 är bärlinakolumnen för lågspänningskabel 4–6 mm², 0,05 tim/m."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "BUNTBAND 300 mm",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1516084",
+      "tsk_material_name": "BUNTBAND T120I 100 ST",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 328.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "EXQJ 3X6/6 PÅ LINA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207518116",
+      "tsk_work_description": "LSP KABLAR BÄRLINA 4-6 KVMM",
+      "tsk_construction_stage": "Utanpåliggande kabelförläggning",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "0001530",
+      "tsk_material_name": "EXQJ PURE 3X6/6 1KV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 112.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
