@@ -1,0 +1,30 @@
+{
+  "itm_name": "HALOGENFRITT TOMT FLEXRÖR 16 mm INBILAT MED MASKIN I TRÄ ELLER TEGEL",
+  "itm_description": "HALOGENFRITT TOMT FLEXRÖR 16 mm INBILAT MED MASKIN I TRÄ ELLER TEGEL.",
+  "itm_image": "",
+  "itm_keywords": [
+    "FLEXSLANG",
+    "VP-SLANG"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "HALOGENFRITT TOMT FLEXRÖR 16 mm INBILAT MED MASKIN I TRÄ ELLER TEGEL",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "206504120",
+      "tsk_work_description": "INBIL. VP-RÖR 16-20 TGL. FÖRE PUTS",
+      "tsk_construction_stage": "Infälld kanalisation",
+      "tsk_quantity_unit": "m",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.12,
+      "tsk_material_number": "1414081",
+      "tsk_material_name": "FLEXRÖR 16MM HF LF 50M",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 19.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
