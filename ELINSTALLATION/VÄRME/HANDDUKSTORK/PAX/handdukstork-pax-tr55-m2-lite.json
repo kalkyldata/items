@@ -1,0 +1,71 @@
+{
+  "itm_name": "HANDDUKSTORK PAX TR55 M2 LITE",
+  "itm_description": "ELEKTRISK HANDDUKSTORK PAX TR55 M2 LITE, ROSTFRITT STÅL, 38 W, 230 V, IP44. BREDD 460 MM, HÖJD 740 MM, VIKT 2,5 KG. MOMENTO II TIMER. ANSLUTNINGSPLINT, FAST ANSLUTNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "HANDDUK",
+    "9412063",
+    "3515-1",
+    "MOMENTO II",
+    "TORK"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Matningskabel ingår inte, plugg avser betong och skruvhålen tätas med våtrumssilikon."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "PLUGG RÖD 5,5X35",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 8.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1507231",
+      "tsk_material_name": "PLUGG RÖD 5,5X35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 135.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "VÅTRUMSSILIKON",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1694218",
+      "tsk_material_name": "BYGG- & SANITETSSILIKON TRANSP",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.03,
+      "tsk_material_user_price": 322.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "HANDDUKSTORK PAX TR55 M2 LITE",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209538100",
+      "tsk_work_description": "ELRADIATOR TOM 5KG -5 INK",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.37,
+      "tsk_material_number": "9412063",
+      "tsk_material_name": "HANDDUKSTORK TR55 M2 LITE",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2955.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

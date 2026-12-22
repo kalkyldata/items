@@ -1,0 +1,56 @@
+{
+  "itm_name": "ELRADIATOR PAX LYX 11-508 800 W 230 V",
+  "itm_description": "OLJEFYLLD ELRADIATOR PAX LYX 11-508, ENKELPANEL, 800 W, 230 V, IP24. HÖJD 500 MM, LÄNGD 800 MM, DJUP 80 MM, VIKT 16 KG. INKLUSIVE VÄGGKONSOLER OCH VÄGGDOSA. FAST ANSLUTNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "ELEMENT",
+    "OLJERADIATOR",
+    "8557759",
+    "6275-9",
+    "11-508LYX",
+    "22-508LYX",
+    "RADIATOR"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Matningskabel ingår inte."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "MONTERINGSSKRUV 5,0X32",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1534901",
+      "tsk_material_name": "MONT SKRUV TMP-C3 5,0X32",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 579.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "ELRADIATOR PAX LYX 11-508 800 W 230 V",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209538120",
+      "tsk_work_description": "ELRADIATOR 5-25KG -5 INK",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.52,
+      "tsk_material_number": "8557759",
+      "tsk_material_name": "RADIATOR PAX LYX 11-508 800W 230V",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6200.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
