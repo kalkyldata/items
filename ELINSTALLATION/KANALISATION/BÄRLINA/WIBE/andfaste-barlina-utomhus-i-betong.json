@@ -5,6 +5,7 @@
   "itm_keywords": [
     "WIBE",
     "HT-611",
+    "84508",
     "VAJER",
     "WIRE",
     "STÅLLINA"
@@ -51,7 +52,7 @@
       "tsk_comments": []
     },
     {
-      "tsk_name": "EXPANDER M10X60 FZV",
+      "tsk_name": "PINNSKRUVEXPANDER M10X60 FZV",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "",
       "tsk_work_description": "",
@@ -59,11 +60,11 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.0,
-      "tsk_material_number": "1509432",
-      "tsk_material_name": "EXPANDER M10X60 FZV",
+      "tsk_material_number": "1509741",
+      "tsk_material_name": "PINNSKRUVEXPANDER M10X60 FZV",
       "tsk_material_type": "SV-ENR",
-      "tsk_material_amount": 0.02,
-      "tsk_material_user_price": 2090.0,
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 30.25,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }
