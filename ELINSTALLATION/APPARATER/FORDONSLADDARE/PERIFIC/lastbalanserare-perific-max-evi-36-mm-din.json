@@ -1,0 +1,87 @@
+{
+  "itm_name": "LASTBALANSERARE PERIFIC MAX EVI 36 MM DIN",
+  "itm_description": "LASTBALANSERARE PERIFIC MAX MED EVI PÅ DINSKENA. TRE ÖPPNINGSBARA STRÖMSENSORER 36 MM SNÄPPS RUNT FASLEDARNA L1, L2 OCH L3, UPP TILL 900 A. DIN-ADAPTER FÖR 230 V TILL 5 V SAMT KABEL RJ12 OCH RJ45 INGÅR. KOMPATIBEL MED ZAPTEC GO OCH ZAPTEC PRO, EASEE HOME OCH CHARGE, CHARGE AMPS, GARO ENTITY, DEFA OCH WALLBOX. INKLUSIVE MÄRKSKYLT. IP20. EXTERN ANTENN INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "LASTVAKT",
+    "ENEGIC",
+    "STRÖMTRAFO",
+    "5012"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Listan saknar lastbalanserare och strömtransformator, så enheten är snäppfäst relä etc. 208528110, 0,31 tim, och de tre sensorerna snäpps var för sig som separat apparat 209515100, 0,02 tim; sensorerna ingår i paketet."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "PERIFIC MAX EVI 36 MM DIN",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208528110",
+      "tsk_work_description": "RELÄ KONT SNÄPPF MAX 12 INK",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.31,
+      "tsk_material_number": "2701082",
+      "tsk_material_name": "LASTBALANS MAX EVI 36MM DIN",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 5450.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "STRÖMSENSOR 36 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209515100",
+      "tsk_work_description": "SNÄPPFASTSÄTTA PER APPARAT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.02,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MÄRKTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595200",
+      "tsk_work_description": "TILLVERKA MÄRKSKYLT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "2973464",
+      "tsk_material_name": "TEJP TZ 231 12 MM SVART/VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1185.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERA MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595100",
+      "tsk_work_description": "MÄRKSKYLT T O M 7 X 3 CM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

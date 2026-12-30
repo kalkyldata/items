@@ -1,0 +1,69 @@
+{
+  "itm_name": "LASTBALANSERARE ZAPTEC SENSE HAN",
+  "itm_description": "LASTBALANSERARE ZAPTEC SENSE FÖR HAN-PORT RJ45. KOMPATIBEL MED ZAPTEC GO, ZAPTEC GO 2 OCH ZAPTEC PRO. ANSLUTS TILL ELMÄTAREN MED MEDFÖLJANDE KABEL OCH FÄSTS MED MEDFÖLJANDE MAGNETPLÅT ELLER DUBBELHÄFTANDE TEJP. INKLUSIVE MÄRKSKYLT. INOMHUS. SOLCELLER STÖDS INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "EFFEKTVAKT",
+    "LASTVAKT",
+    "ZM000821"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Listan saknar lastbalanserare, så tiden är relä, kontaktor etc. oavsett underlag, 208528100, 0,44 tim; magnetplåt och tejp ingår, HAN-porten ska vara öppnad av nätägaren och Kamstrup kan kräva extern 5 V som inte ingår."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "ZAPTEC SENSE HAN",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "208528100",
+      "tsk_work_description": "RELÄ KONT ETC 2,5MM MAX 12 INK",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.44,
+      "tsk_material_number": "2700970",
+      "tsk_material_name": "EFFEKTVAKT SENSE HAN RJ45",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1165.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MÄRKTEJP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595200",
+      "tsk_work_description": "TILLVERKA MÄRKSKYLT",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "2973464",
+      "tsk_material_name": "TEJP TZ 231 12 MM SVART/VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1185.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "MONTERA MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595100",
+      "tsk_work_description": "MÄRKSKYLT T O M 7 X 3 CM",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "",
+      "tsk_material_name": "",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.0,
+      "tsk_material_user_price": 0.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

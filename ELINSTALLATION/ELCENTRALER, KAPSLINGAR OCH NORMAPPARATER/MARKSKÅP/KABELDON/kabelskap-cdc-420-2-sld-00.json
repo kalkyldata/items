@@ -1,0 +1,119 @@
+{
+  "itm_name": "KABELSKÅP CDC 420 MED 2 SLD 00",
+  "itm_description": "VARMFÖRZINKAT KABELSKÅP CDC 420 MED INTEGRERAT MARKFUNDAMENT, SKENSYSTEM 400 A OCH SE-LÅS. TVÅ SÄKRINGSLASTFRÅNSKILJARE SLD 00, 160 A, 3-POLIGA, MED SEX KNIVSÄKRINGAR NH00 160 A. ANSLUTNING 2,5-95 MM2. MÄRKNING INGÅR. IP34D. MÅTT 350X220X1200 MM. SCHAKT INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "MARKSKÅP",
+    "KABELDON"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "SLD 00 är 160 A, så tiden är knivsäkringslåda 125 A med två 3-poliga apparater, eftersom 160 A ligger närmare 125 A än 250 A; gruppen står i listan under ASEA VDH IP65, och säkringsmontaget ingår i koden."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "KAPSLING CDC 420",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209570130",
+      "tsk_work_description": "KNIVSÄKRINGSLÅDA 125A 2ST 3POL",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 1.92,
+      "tsk_material_number": "0732130",
+      "tsk_material_name": "KAPSLING CDC 420",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 8425.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "SÄKRINGSLASTFRÅNSKILJARE SLD 00",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0732749",
+      "tsk_material_name": "SÄKRINGSLASTFRÅNSKILJARE SLD 00",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2905.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "KNIVSÄKRING NH00 160 A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 6.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2046124",
+      "tsk_material_name": "KNIVSÄKRING GG 00 160A 500V",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 268.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595200",
+      "tsk_work_description": "TILLVERKA MÄRKSKYLT",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "2973464",
+      "tsk_material_name": "TEJP TZ 231 12 MM SVART/VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1185.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "MONTERA MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595100",
+      "tsk_work_description": "MÄRKSKYLT T O M 7 X 3 CM",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "2989459",
+      "tsk_material_name": "TB 502 65MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1885.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "SKYLTSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1545003",
+      "tsk_material_name": "TSS 2,9X9,5 SKYLTSKRUV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 810.0
+    }
+  ]
+}

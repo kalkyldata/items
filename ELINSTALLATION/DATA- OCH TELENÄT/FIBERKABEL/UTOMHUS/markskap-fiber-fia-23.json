@@ -1,0 +1,120 @@
+{
+  "itm_name": "MARKSKÅP FIBER FIA 23",
+  "itm_description": "TOMT MARKSKÅP FÖR FIBERSKARVNING, 330X1000X198 MM, HÖJD ÖVER MARK 850 MM. UTDRAGBAR SOCKEL, ANKARSKENA, MONTAGEPLATTA, LÅSREGEL, MARKISOLERING OCH TAKISOLERING INGÅR. LÅSSATS, TÄTNINGSMASSA OCH MÄRKNING INGÅR. IP34D. SKARVBOX INGÅR INTE. SCHAKT INGÅR INTE.",
+  "itm_image": "",
+  "itm_keywords": [
+    "FIBERSKÅP",
+    "C3 CONNECT",
+    "2/NBDA 101 75/3"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tätningen är egen tid 0,20 tim eftersom listan saknar kod för att täta markskåp; låsningen ingår i uppställningen, och skarvboxen ligger i de egna skarvboxartiklarna."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "MARKSKÅP FIBER FIA 23",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209576100",
+      "tsk_work_description": "UPPSTÄLLA ENHET 5-50KG",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.18,
+      "tsk_material_number": "5060287",
+      "tsk_material_name": "MARKSKÅP FIBER FIA 23",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 9175.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "LÅSSATS MARKSKÅP",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0731105",
+      "tsk_material_name": "LÅSSATS TILL MARKSKÅP C3",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 826.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "TÄTNINGSMASSA",
+      "tsk_work_type": "Övrig tid",
+      "tsk_work_code": "",
+      "tsk_work_description": "TÄTA MARKSKÅP",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.2,
+      "tsk_material_number": "1694168",
+      "tsk_material_name": "TÄTNINGSMASSA SILIKON 310 ML",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 1690.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595200",
+      "tsk_work_description": "TILLVERKA MÄRKSKYLT",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.05,
+      "tsk_material_number": "2973464",
+      "tsk_material_name": "TEJP TZ 231 12 MM SVART/VIT",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1185.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "MONTERA MÄRKSKYLT",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209595100",
+      "tsk_work_description": "MÄRKSKYLT T O M 7 X 3 CM",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.07,
+      "tsk_material_number": "2989459",
+      "tsk_material_name": "TB 502 65MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 1885.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "SKYLTSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1545003",
+      "tsk_material_name": "TSS 2,9X9,5 SKYLTSKRUV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 810.0
+    }
+  ]
+}
