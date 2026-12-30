@@ -1,0 +1,64 @@
+{
+  "itm_name": "KABELSKYDD BÖJ 16 MM",
+  "itm_description": "KABELSKYDD BÖJ 16 MM PÅ STOLPE ELLER VÄGG INKLUSIVE ETT SNABBFÄSTE OCH BETONGSKRUV.",
+  "itm_image": "",
+  "itm_keywords": [
+    "XSHIELD",
+    "STOLPE"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [],
+  "itm_tasks": [
+    {
+      "tsk_name": "KABELSKYDD BÖJ 16 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207677100",
+      "tsk_work_description": "SKYDDSRÖR",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.19,
+      "tsk_material_number": "0665065",
+      "tsk_material_name": "KABELSKYDD BÖJ 16 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 154.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SNABBFÄSTE 16 MM",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0665091",
+      "tsk_material_name": "KABELSKYDD SNABBFÄSTE 16 MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 22.5,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556708",
+      "tsk_material_name": "BETONGSKRUV MMS-S MF 7,5X50 FZV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 6025.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

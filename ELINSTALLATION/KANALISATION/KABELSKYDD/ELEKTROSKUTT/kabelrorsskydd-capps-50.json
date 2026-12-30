@@ -1,0 +1,51 @@
+{
+  "itm_name": "KABELRÖRSSKYDD CAPPS 50",
+  "itm_description": "KABELRÖRSSKYDD CAPPS 50 DÄR MARKRÖRET GÅR UPP PÅ FASADEN OCH KABELSKYDDET TAR VID, INKLUSIVE BETONGSKRUV.",
+  "itm_image": "",
+  "itm_keywords": [
+    "FASAD",
+    "MARKRÖR"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är kabelskydd bredare än 75 mm, eftersom Capps 50 är 84 mm bred."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "KABELRÖRSSKYDD CAPPS 50",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "207677110",
+      "tsk_work_description": "KABELSKYDD",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.23,
+      "tsk_material_number": "0665009",
+      "tsk_material_name": "KABELRÖRSSKYDD CAPPS 50MM",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 503.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "BETONGSKRUV",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 2.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1556708",
+      "tsk_material_name": "BETONGSKRUV MMS-S MF 7,5X50 FZV",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.02,
+      "tsk_material_user_price": 6025.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
