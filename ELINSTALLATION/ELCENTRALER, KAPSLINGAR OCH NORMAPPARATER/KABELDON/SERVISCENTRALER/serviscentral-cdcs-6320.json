@@ -1,6 +1,6 @@
 {
   "itm_name": "SERVISCENTRAL CDCS 6320",
-  "itm_description": "FÖRMONTERAD SERVISCENTRAL CDCS 6320 FÖR DIREKTMÄTNING, 63 A, MED INTEGRERAT MARKFUNDAMENT, ABONNENTLÅS OCH DIN-LÅS. ANSLUTNING FÖR SERVISKABEL OCH EN UTGÅENDE KABEL INGÅR. TRE DIAZEDSÄKRINGAR DIII 63 A MED PROPPHUV OCH PASSDEL. MÄRKNING INGÅR. IP34D. MÅTT 350X220X1800 MM. ELMÄTAREN INGÅR INTE. SCHAKT INGÅR INTE.",
+  "itm_description": "FÖRMONTERAD SERVISCENTRAL CDCS 6320 FÖR DIREKTMÄTNING, 63 A, MED INTEGRERAT MARKFUNDAMENT, ABONNENTLÅS OCH DIN-LÅS. ANSLUTNING FÖR SERVISKABEL OCH EN UTGÅENDE KABEL INGÅR. TRE DIAZEDSÄKRINGAR DIII 63 A MED PROPPHUV OCH PASSDEL. EN UTGÅENDE GRUPP SLD 000 MED TRE KNIVSÄKRINGAR NH000 63 A. MÄRKNING INGÅR. IP34D. MÅTT 350X220X1800 MM. ELMÄTAREN INGÅR INTE. SCHAKT INGÅR INTE.",
   "itm_image": "",
   "itm_keywords": [
     "MARKSKÅP",
@@ -10,7 +10,7 @@
   "itm_quantity": 1,
   "itm_comments": [
     {
-      "text": "Tiden är gängsäkringslåda 63 A plus mätartavla 63 A, eftersom centralen har tre DIII-säkringar och en inbyggd mätartavla; gruppen står under ASEA VDH IP65, säkringsmontaget ingår i koderna, och elmätaren ingår inte."
+      "text": "Tiden är gängsäkringslåda 63 A plus mätartavla 63 A, eftersom centralen är 63 A med DIII och en utgående SLD 000; gruppen står under ASEA VDH IP65, säkringsmontaget ingår i koderna, och elmätaren ingår inte."
     }
   ],
   "itm_tasks": [
@@ -98,6 +98,40 @@
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
       "tsk_material_user_price": 62.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "SÄKRINGSLASTFRÅNSKILJARE SLD 000",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "0732747",
+      "tsk_material_name": "SÄKRINGSLASTFRÅNSKILJARE SLD 000",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2060.0
+    },
+    {
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": [],
+      "tsk_name": "KNIVSÄKRING NH000 63 A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "2046116",
+      "tsk_material_name": "KNIVSÄKRING GG 000 63A 500V",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 201.0
     },
     {
       "tsk_construction_stage": "Montage apparater",
