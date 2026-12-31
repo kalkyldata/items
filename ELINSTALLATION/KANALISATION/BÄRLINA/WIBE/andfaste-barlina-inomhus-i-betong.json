@@ -1,11 +1,10 @@
 {
   "itm_name": "ÄNDFÄSTE BÄRLINA INOMHUS I BETONG",
-  "itm_description": "SPÄNNÖGLA HT-611 MED FÖRZINKAT LÅSRÖR HT-68 OCH EXPANDER M10, FÖR ENA ÄNDEN AV EN 5 MM BÄRLINA I BETONG INOMHUS.",
+  "itm_description": "ÄNDFÄSTE HT-14 MED SPÄNNÖGLA HT-611, FÖRZINKAT LÅSRÖR HT-68 OCH ELFÖRZINKAD EXPANDER M10X85, FÖR ENA ÄNDEN AV EN 5 MM BÄRLINA I BETONG INOMHUS.",
   "itm_image": "",
   "itm_keywords": [
     "WIBE",
-    "HT-611",
-    "84108",
+    "84109",
     "VAJER",
     "WIRE",
     "STÅLLINA"
@@ -13,12 +12,12 @@
   "itm_quantity": 1,
   "itm_comments": [
     {
-      "text": "5 mm-tråden är cirka 20 mm², så ändfästet är 2012501110, 0,42 tim per fäste."
+      "text": "5 mm-tråden är cirka 20 mm², så ändfästet är 2012501110, 0,42 tim per fäste, och HT-14 monteras med en expander."
     }
   ],
   "itm_tasks": [
     {
-      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_name": "ÄNDFÄSTE HT-14",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "2012501110",
       "tsk_work_description": "ÄNDFÄSTEN 10 TOM 25MM",
@@ -26,6 +25,23 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.42,
+      "tsk_material_number": "1129537",
+      "tsk_material_name": "ÄNDFÄSTE HT-14",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 335.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
       "tsk_material_number": "1129573",
       "tsk_material_name": "SPÄNNÖGLA HT-611 M10X125",
       "tsk_material_type": "SV-ENR",
@@ -52,7 +68,7 @@
       "tsk_comments": []
     },
     {
-      "tsk_name": "PINNSKRUVEXPANDER M10X60 FZB",
+      "tsk_name": "PINNSKRUVEXPANDER M10X85 FZB",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "",
       "tsk_work_description": "",
@@ -60,11 +76,11 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.0,
-      "tsk_material_number": "1509740",
-      "tsk_material_name": "PINNSKRUVEXPANDER M10X60 FZB",
+      "tsk_material_number": "1509743",
+      "tsk_material_name": "PINNSKRUVEXPANDER M10X85 FZB",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
-      "tsk_material_user_price": 24.4,
+      "tsk_material_user_price": 28.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }

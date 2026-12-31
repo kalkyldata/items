@@ -1,11 +1,10 @@
 {
   "itm_name": "ÄNDFÄSTE BÄRLINA UTOMHUS I BETONG",
-  "itm_description": "VARMFÖRZINKAD SPÄNNÖGLA HT-611 MED ROSTFRITT LÅSRÖR HTR-68 OCH VARMFÖRZINKAD EXPANDER M10, FÖR ENA ÄNDEN AV EN 4 MM ROSTFRI BÄRLINA I BETONG.",
+  "itm_description": "VARMFÖRZINKAT ÄNDFÄSTE HT-14 MED SPÄNNÖGLA HT-611, ROSTFRITT LÅSRÖR HTR-68 OCH VARMFÖRZINKAD EXPANDER M10X85, FÖR ENA ÄNDEN AV EN 4 MM ROSTFRI BÄRLINA I BETONG.",
   "itm_image": "",
   "itm_keywords": [
     "WIBE",
-    "HT-611",
-    "84508",
+    "84509",
     "VAJER",
     "WIRE",
     "STÅLLINA"
@@ -13,12 +12,12 @@
   "itm_quantity": 1,
   "itm_comments": [
     {
-      "text": "4 mm-tråden är cirka 13 mm², så ändfästet är 2012501110, 0,42 tim per fäste. Låsröret är rostfritt, öglan och expandern varmförzinkade."
+      "text": "4 mm-tråden är cirka 13 mm², så ändfästet är 2012501110, 0,42 tim per fäste, med rostfritt låsrör och varmförzinkad HT-14, ögla och expander."
     }
   ],
   "itm_tasks": [
     {
-      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_name": "ÄNDFÄSTE HT-14",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "2012501110",
       "tsk_work_description": "ÄNDFÄSTEN 10 TOM 25MM",
@@ -26,6 +25,23 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.42,
+      "tsk_material_number": "1129537",
+      "tsk_material_name": "ÄNDFÄSTE HT-14",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 335.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
       "tsk_material_number": "1129573",
       "tsk_material_name": "SPÄNNÖGLA HT-611 M10X125",
       "tsk_material_type": "SV-ENR",
@@ -52,7 +68,7 @@
       "tsk_comments": []
     },
     {
-      "tsk_name": "PINNSKRUVEXPANDER M10X60 FZV",
+      "tsk_name": "PINNSKRUVEXPANDER M10X85 FZV",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "",
       "tsk_work_description": "",
@@ -60,11 +76,11 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 1.0,
       "tsk_work_task_duration": 0.0,
-      "tsk_material_number": "1509741",
-      "tsk_material_name": "PINNSKRUVEXPANDER M10X60 FZV",
+      "tsk_material_number": "1509744",
+      "tsk_material_name": "PINNSKRUVEXPANDER M10X85 FZV",
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
-      "tsk_material_user_price": 30.25,
+      "tsk_material_user_price": 34.75,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }

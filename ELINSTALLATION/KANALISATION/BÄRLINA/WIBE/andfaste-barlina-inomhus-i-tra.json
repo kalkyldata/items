@@ -1,10 +1,9 @@
 {
   "itm_name": "ÄNDFÄSTE BÄRLINA INOMHUS I TRÄ",
-  "itm_description": "ÄNDFÄSTE HT-14 MED FÖRZINKAT LÅSRÖR HT-68 OCH TVÅ MONTERINGSSKRUV 5X45, FÖR ENA ÄNDEN AV EN 5 MM BÄRLINA I TRÄ INOMHUS.",
+  "itm_description": "ÄNDFÄSTE HT-14 MED SPÄNNÖGLA HT-611, FÖRZINKAT LÅSRÖR HT-68 OCH TVÅ MONTERINGSSKRUV 5X45, FÖR ENA ÄNDEN AV EN 5 MM BÄRLINA I TRÄ INOMHUS.",
   "itm_image": "",
   "itm_keywords": [
     "WIBE",
-    "HT-14",
     "VAJER",
     "WIRE",
     "STÅLLINA"
@@ -12,7 +11,7 @@
   "itm_quantity": 1,
   "itm_comments": [
     {
-      "text": "5 mm-tråden är cirka 20 mm², så ändfästet är 2012501110, 0,42 tim per fäste. Underlaget ändrar bara skruven."
+      "text": "5 mm-tråden är cirka 20 mm², så ändfästet är 2012501110, 0,42 tim per fäste."
     }
   ],
   "itm_tasks": [
@@ -30,6 +29,23 @@
       "tsk_material_type": "SV-ENR",
       "tsk_material_amount": 1.0,
       "tsk_material_user_price": 335.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SPÄNNÖGLA HT-611",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Utanpåliggande kanalisation",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1129573",
+      "tsk_material_name": "SPÄNNÖGLA HT-611 M10X125",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 279.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     },
