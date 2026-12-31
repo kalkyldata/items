@@ -1,0 +1,50 @@
+{
+  "itm_name": "SKYDDSTRANSFORMATOR PVS100A 48 VAC PÅ VÄGG",
+  "itm_description": "SKYDDSTRANSFORMATOR 230 VAC TILL 48 VAC, 96 VA. IP54. PÅ VÄGG. MED MITTUTTAG, SÅ 24-0-24 V GÅR OCKSÅ ATT TA UT. FÄSTS MED TRE SKRUVAR. INKLUSIVE FÄSTMATERIAL. FÖR SELV- OCH PELV-KRETSAR.",
+  "itm_image": "",
+  "itm_keywords": [
+    "TRAFO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling. Samma kapsling som PVS100A 24 V fästs med tre skruvar, och fästhålen är M4 så skruven är 4,2x35."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUV 4,2X35",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1547215",
+      "tsk_material_name": "MONT SKRUV TEL-C5M 4,2X35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 868.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKYDDSTRANSFORMATOR PVS100A 48 V",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5204076",
+      "tsk_material_name": "SKYDDSTRAFO 230/48V 1-FAS",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3910.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

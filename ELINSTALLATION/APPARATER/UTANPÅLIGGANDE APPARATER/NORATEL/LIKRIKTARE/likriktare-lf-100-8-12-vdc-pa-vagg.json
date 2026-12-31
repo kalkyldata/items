@@ -1,0 +1,51 @@
+{
+  "itm_name": "LIKRIKTARE LF 100-8 12 VDC PÅ VÄGG",
+  "itm_description": "OFILTRERAD LIKRIKTARE 230 VAC TILL 12 VDC, 8 A, 100 W. IP44. PÅ VÄGG ELLER I TAK. SPÄNNINGEN FÅR VARIERA. INKLUSIVE FÄSTMATERIAL. FÖR KONTAKTORER, MAGNETVENTILER OCH ANNAN UTRUSTNING SOM TÅL GROV LIKSPÄNNING. AVSEDD FÖR STYRDON, ELEKTRONIK KRÄVER FILTRERAD SPÄNNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "LFDC100-8",
+    "NÄTAGGREGAT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling. Samma kapsling som LF96C har fyra fästpunkter med hål 5,5 mm, så skruven är 5x33."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUV C4 5X33",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 4.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1530885",
+      "tsk_material_name": "MULTISKRUV EL PH2 5X33",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 512.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LIKRIKTARE LF 100-8",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5218010",
+      "tsk_material_name": "LIKRIKTARE LF 100-8 DC",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 7200.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

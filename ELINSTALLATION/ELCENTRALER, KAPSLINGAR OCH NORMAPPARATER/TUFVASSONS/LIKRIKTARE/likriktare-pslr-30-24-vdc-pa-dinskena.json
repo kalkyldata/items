@@ -1,0 +1,33 @@
+{
+  "itm_name": "LIKRIKTARE PSLR 30 24 VDC PÅ DIN-SKENA",
+  "itm_description": "STABILISERAD LIKRIKTARE 230 VAC TILL 24 VDC, 1,0 A. IP40. 3 MODULER. PÅ DIN-SKENA I NORMCENTRAL. FÖR LARM, GIVARE OCH ANNAN 24 VDC-UTRUSTNING SOM KRÄVER JÄMN SPÄNNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "NÄTAGGREGAT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "LIKRIKTARE PSLR 30",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5214256",
+      "tsk_material_name": "Likriktare 230/24Vdc 1A 24W",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2230.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

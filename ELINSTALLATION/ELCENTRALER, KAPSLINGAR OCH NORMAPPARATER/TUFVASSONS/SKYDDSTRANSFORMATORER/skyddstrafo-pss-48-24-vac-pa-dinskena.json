@@ -1,0 +1,33 @@
+{
+  "itm_name": "SKYDDSTRANSFORMATOR PSS 48 24 VAC PÅ DIN-SKENA",
+  "itm_description": "SKYDDSTRANSFORMATOR 230 VAC TILL 24 VAC, 48 VA, 2 A. IP40. 4 MODULER. PÅ DIN-SKENA I NORMCENTRAL. FÖR SELV- OCH PELV-KRETSAR, TILL EXEMPEL STÄLLDON, TERMOSTATER OCH SIGNALER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "TRAFO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKYDDSTRANSFORMATOR PSS 48",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5204311",
+      "tsk_material_name": "SKYDDSTRAFO PSS 48",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 2175.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

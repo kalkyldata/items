@@ -1,0 +1,50 @@
+{
+  "itm_name": "SKYDDSTRANSFORMATOR PVS120A 24 VAC PÅ VÄGG",
+  "itm_description": "SKYDDSTRANSFORMATOR 230 VAC TILL 24 VAC, 120 VA, 5 A. IP54. PÅ VÄGG. DUBBELISOLERAD. FÄSTS MED TRE SKRUVAR. INKLUSIVE FÄSTMATERIAL. FÖR SELV- OCH PELV-KRETSAR, TILL EXEMPEL STÄLLDON, TERMOSTATER OCH SIGNALER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "TRAFO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling. Fästhålen är M4, så skruven är 4,2x35."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUV 4,2X35",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1547215",
+      "tsk_material_name": "MONT SKRUV TEL-C5M 4,2X35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 868.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "SKYDDSTRANSFORMATOR PVS120A",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5204078",
+      "tsk_material_name": "SKYDDSTRAFO 230/24V 1-FAS",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3050.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

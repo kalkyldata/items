@@ -1,0 +1,33 @@
+{
+  "itm_name": "NÄTAGGREGAT SITOP PSU100E 48 VDC PÅ DIN-SKENA",
+  "itm_description": "STABILISERAT NÄTAGGREGAT 230 VAC TILL 48 VDC, 5 A, 240 W. IP20. BREDD 42 MM. PÅ DIN-SKENA I NORMCENTRAL. UTSPÄNNINGEN GÅR ATT JUSTERA. FÖR 48 VDC-STYRNING OCH ANNAN UTRUSTNING SOM KRÄVER JÄMN SPÄNNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "6EP3344-0SB00-0AY0"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "NÄTAGGREGAT SITOP 48 VDC",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5213328",
+      "tsk_material_name": "NÄTDON PSU100E 1-F/48V/5A",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 11000.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

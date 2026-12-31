@@ -1,0 +1,50 @@
+{
+  "itm_name": "LIKRIKTARE PVLF 61 24 VDC PÅ VÄGG",
+  "itm_description": "FILTRERAD LIKRIKTARE 230 VAC TILL 24 VDC, 2,5 A, 60 W. IP54. PÅ VÄGG. OSTABILISERAD LIKSPÄNNING SOM FÖLJER LASTEN. FÄSTS MED TRE SKRUVAR. INKLUSIVE FÄSTMATERIAL. FÖR 24 VDC-UTRUSTNING SOM TÅL FILTRERAD LIKSPÄNNING.",
+  "itm_image": "",
+  "itm_keywords": [
+    "NÄTAGGREGAT"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling. Kapslingen har tre fästöron och hålen är för M4, så skruven är 4,2x35."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKRUV 4,2X35",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "",
+      "tsk_work_description": "",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 3.0,
+      "tsk_work_task_duration": 0.0,
+      "tsk_material_number": "1547215",
+      "tsk_material_name": "MONT SKRUV TEL-C5M 4,2X35",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 868.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    },
+    {
+      "tsk_name": "LIKRIKTARE PVLF 61",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5214412",
+      "tsk_material_name": "LIKRIKTARE PVLF 61/24",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 6325.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}

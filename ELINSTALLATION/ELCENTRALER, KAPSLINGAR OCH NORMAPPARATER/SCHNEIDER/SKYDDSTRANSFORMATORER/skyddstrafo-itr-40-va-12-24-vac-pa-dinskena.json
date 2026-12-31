@@ -1,0 +1,34 @@
+{
+  "itm_name": "SKYDDSTRANSFORMATOR ITR 40 VA 12-24 VAC PÅ DIN-SKENA",
+  "itm_description": "SKYDDSTRANSFORMATOR 230 VAC TILL 12 VAC ELLER 24 VAC, 40 VA. 12 V GER 3,33 A, 24 V GER 1,7 A. INBYGGT KORTSLUTNINGSSKYDD. 5 MODULER. PÅ DIN-SKENA I NORMCENTRAL. FÖR SELV-KRETSAR, TILL EXEMPEL RINGLEDNING, STÄLLDON OCH SIGNALER.",
+  "itm_image": "",
+  "itm_keywords": [
+    "A9A15220",
+    "TRAFO"
+  ],
+  "itm_quantity": 1,
+  "itm_comments": [
+    {
+      "text": "Tiden är transformator 15-500 VA, 0,45 tim, och omfattar montage och inkoppling."
+    }
+  ],
+  "itm_tasks": [
+    {
+      "tsk_name": "SKYDDSTRANSFORMATOR ITR 40 VA",
+      "tsk_work_type": "SV-ATL",
+      "tsk_work_code": "209552100",
+      "tsk_work_description": "TRANSFORMATOR 15-500 VA",
+      "tsk_construction_stage": "Montage apparater",
+      "tsk_quantity_unit": "st",
+      "tsk_total_quantity": 1.0,
+      "tsk_work_task_duration": 0.45,
+      "tsk_material_number": "5203048",
+      "tsk_material_name": "Skyddstrafo 40VA 12-24V",
+      "tsk_material_type": "SV-ENR",
+      "tsk_material_amount": 1.0,
+      "tsk_material_user_price": 3950.0,
+      "tsk_resource_type": "Electrician",
+      "tsk_comments": []
+    }
+  ]
+}
