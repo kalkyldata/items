@@ -1,10 +1,12 @@
 {
   "itm_name": "KABELSKYDD FLEXIBEL BÖJ 22 MM",
-  "itm_description": "KABELSKYDD FLEXIBEL BÖJ 22 MM PÅ STOLPE ELLER VÄGG INKLUSIVE TVÅ KLAMRAR OCH BETONGSKRUV.",
+  "itm_description": "KABELSKYDD FLEXIBEL BÖJ 22 MM PÅ STOLPE ELLER VÄGG INKLUSIVE TVÅ KLAMRAR OCH SKRUV C4.",
   "itm_image": "",
   "itm_keywords": [
     "XSHIELD",
-    "STOLPE"
+    "PMFLEX",
+    "METALL",
+    "UTOMHUS"
   ],
   "itm_quantity": 1,
   "itm_comments": [
@@ -48,7 +50,7 @@
       "tsk_comments": []
     },
     {
-      "tsk_name": "BETONGSKRUV",
+      "tsk_name": "SKRUV C4 5X33",
       "tsk_work_type": "SV-ATL",
       "tsk_work_code": "",
       "tsk_work_description": "",
@@ -56,11 +58,11 @@
       "tsk_quantity_unit": "st",
       "tsk_total_quantity": 4.0,
       "tsk_work_task_duration": 0.0,
-      "tsk_material_number": "1556708",
-      "tsk_material_name": "BETONGSKRUV MMS-S MF 7,5X50 FZV",
+      "tsk_material_number": "1530885",
+      "tsk_material_name": "MULTISKRUV EL PH2 5X33",
       "tsk_material_type": "SV-ENR",
-      "tsk_material_amount": 0.02,
-      "tsk_material_user_price": 6025.0,
+      "tsk_material_amount": 0.01,
+      "tsk_material_user_price": 512.0,
       "tsk_resource_type": "Electrician",
       "tsk_comments": []
     }
